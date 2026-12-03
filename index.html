@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Simulador CBS 2027: quanto sua empresa paga a mais na reforma tributária</title>
+<meta name="description" content="Em 1º de janeiro de 2027 o PIS e a Cofins são extintos e a CBS entra a 11,2%, com IBS de 0,1%. Calcule a carga de 2026 e de 2027 com créditos, veja o impacto por setor (redução de 30%, 60% ou zero) e o reajuste de preço necessário. Grátis, no navegador.">
+<link rel="canonical" href="https://jwrkh0943-ctrl.github.io/br-calc/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-2935953160873995">
+<meta name="theme-color" content="#146b45">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Simulador 2027">
+<meta property="og:title" content="Simulador CBS 2027: quanto sua empresa paga a mais">
+<meta property="og:description" content="CBS de 11,2% substitui PIS/Cofins em 2027. Compare a carga atual e a nova com créditos amplos, por setor, e veja o reajuste de preço necessário.">
+<meta property="og:url" content="https://jwrkh0943-ctrl.github.io/br-calc/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23146b45'/%3E%3Ctext x='32' y='43' font-size='24' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3EBR%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Simulador da transição CBS/IBS 2026 → 2027",
+  "url":"https://jwrkh0943-ctrl.github.io/br-calc/",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Qualquer navegador",
+  "inLanguage":"pt-BR",
+  "isAccessibleForFree":true,
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},
+  "description":"Compara o PIS/Cofins de 2026 com a CBS de 11,2% e o IBS de 0,1% de 2027, considerando regime cumulativo ou não cumulativo, créditos sobre compras e reduções setoriais de 30%, 60% e 100%.",
+  "featureList":[
+    "Carga federal de 2026 e 2027 lado a lado",
+    "Créditos sobre compras no regime atual e na CBS",
+    "Redução setorial de 30%, 60% e alíquota zero",
+    "Reajuste de preço necessário para manter a margem",
+    "Ponto de equilíbrio: quanto de compra creditável zera o impacto",
+    "Cronograma da reforma até 2033"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Ferramentas gratuitas","item":"https://jwrkh0943-ctrl.github.io/"},
+    {"@type":"ListItem","position":2,"name":"Simulador CBS 2027","item":"https://jwrkh0943-ctrl.github.io/br-calc/"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"A CBS em 2027 será de 11,3% ou 11,2%?","acceptedAnswer":{"@type":"Answer","text":"A alíquota de referência calculada pelo TCU é 11,3% (11,3468% arredondado). O art. 347 da LC 214/2025 manda reduzir 0,1 ponto percentual em 2027 e 2028, então a CBS padrão cobrada em 2027 é 11,2%. O Senado tem até 15/12/2026 para fixar a referência por resolução; se não houver resolução até 22/12/2026, valem os 11,3% calculados pelo TCU a partir de 1º/01/2027. O simulador permite trocar a alíquota."}},
+    {"@type":"Question","name":"O PIS e a Cofins acabam quando?","acceptedAnswer":{"@type":"Answer","text":"Em 1º de janeiro de 2027. A partir dessa data, PIS, PIS-Importação, Cofins e Cofins-Importação são extintos e substituídos pela CBS. O IPI também é reduzido a zero, exceto para produtos que concorrem com a Zona Franca de Manaus. Em 2026 os dois tributos ainda existem e são pagos integralmente; as alíquotas de 0,9% da CBS e 0,1% do IBS foram apenas testes."}},
+    {"@type":"Question","name":"Por que a alíquota de 11,2% não significa 11,2% de carga?","acceptedAnswer":{"@type":"Answer","text":"Porque a CBS é não cumulativa e calculada \"por fora\": você debita 11,2% sobre as vendas e credita o mesmo tributo pago nas compras. Se as compras creditáveis representam 35% do faturamento, a carga líquida cai para cerca de 7,3% do faturamento. Já o PIS/Cofins cumulativo (3,65%) não dá crédito, e o não cumulativo (9,25%) tem créditos mais restritos. Por isso duas empresas com o mesmo faturamento podem ter resultados opostos."}},
+    {"@type":"Question","name":"O que são as reduções de 30% e 60%?","acceptedAnswer":{"@type":"Answer","text":"São regimes diferenciados da LC 214/2025. O art. 127 reduz 30% das alíquotas para serviços de profissões intelectuais regulamentadas (advogados, contadores, engenheiros, médicos veterinários e outros 14 conselhos), desde que a sociedade cumpra os requisitos. O art. 128 reduz 60% para educação, saúde, dispositivos médicos, medicamentos, alimentos, produtos de higiene de baixa renda, insumos agropecuários, produções culturais e desportivas, entre outros. A cesta básica nacional tem alíquota zero (art. 125)."}},
+    {"@type":"Question","name":"E o ICMS e o ISS em 2027?","acceptedAnswer":{"@type":"Answer","text":"Continuam iguais em 2027 e 2028. Nesses dois anos o IBS é cobrado em 0,1% (0,05% estadual + 0,05% municipal) e o ICMS/ISS seguem integrais. A substituição gradual começa em 2029, com redução de 10% ao ano do ICMS/ISS, e termina em 2033. Por isso este simulador compara os tributos federais sobre o consumo (PIS/Cofins → CBS + IBS) e não soma ICMS/ISS, que são iguais nos dois anos."}},
+    {"@type":"Question","name":"Minha empresa é do Simples Nacional. Serve para mim?","acceptedAnswer":{"@type":"Answer","text":"Este simulador foi feito para Lucro Real e Lucro Presumido. O Simples Nacional tem regime próprio na reforma (LC 214/2025, arts. 41-A e seguintes): o IBS e a CBS serão cobrados dentro do DAS, com opção de recolhimento por fora para aproveitar créditos. As regras e alíquotas do Simples na transição ainda dependem de regulamentação e de resolução do CGSN, então não são simuladas aqui."}},
+    {"@type":"Question","name":"O que é o Imposto Seletivo?","acceptedAnswer":{"@type":"Answer","text":"É um tributo federal novo, cobrado a partir de 2027 sobre bens e serviços considerados prejudiciais à saúde ou ao meio ambiente — cigarros, bebidas alcoólicas, bebidas açucaradas, veículos, embarcações, aeronaves e apostas, entre outros. Ele tem alíquota específica por produto (não um percentual único) e é cobrado uma única vez na cadeia. Não entra no cálculo deste simulador."}},
+    {"@type":"Question","name":"O crédito da CBS é sempre integral?","acceptedAnswer":{"@type":"Answer","text":"Não. A LC 214/2025 permite crédito sobre quase todas as aquisições tributadas, mas veda o crédito de bens e serviços de uso ou consumo pessoal, de aquisições de quem não destacou o tributo e de algumas operações específicas. O crédito também depende de a compra ter sido efetivamente tributada. Neste simulador, o campo \"compras e despesas com direito a crédito\" deve receber só o que realmente gera crédito."}},
+    {"@type":"Question","name":"Como funciona o split payment em 2027?","acceptedAnswer":{"@type":"Answer","text":"No split payment, o IBS e a CBS são separados no momento do pagamento: o valor do tributo é retido automaticamente e recolhido, em vez de o fornecedor receber tudo e pagar depois. A LC 214/2025 prevê a implementação gradual a partir de 2027, com regulamentação do Comitê Gestor do IBS e da Receita Federal. O efeito prático é de fluxo de caixa, não de alíquota, e não altera o cálculo deste simulador."}},
+    {"@type":"Question","name":"Este simulador substitui meu contador?","acceptedAnswer":{"@type":"Answer","text":"Não. Ele é uma estimativa de planejamento, com premissas simplificadas: receita e compras constantes, mesma alíquota para todas as operações e crédito integral no que foi marcado como creditável. Empresas reais têm mix de produtos, benefícios fiscais, créditos presumidos, regime especial por atividade e regras de transição. Use o número para conversar com seu contador e revisar contratos e preços — não como apuração fiscal."}}
+  ]
+}
+</script>
+</head>
+<body class="theme-br">
+<a class="skip" href="#calc">Ir para o simulador</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="/br-calc/"><span class="brand-mark">BR</span><span>Simulador 2027<small>Reforma tributária · CBS &amp; IBS</small></span></a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="#calc" aria-current="page">Simulador</a>
+      <a href="#setores" class="opt">Setores</a>
+      <a href="#cronograma" class="opt">Cronograma</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <section class="hero">
+    <span class="eyebrow"><span class="dot"></span>CBS 11,2% + IBS 0,1% a partir de 01/01/2027</span>
+    <h1>Em 2027, o PIS e a Cofins acabam. <span class="hl">Quanto a sua empresa paga a mais?</span></h1>
+    <p class="lede">A CBS entra com alíquota nominal de 11,2% e crédito amplo sobre compras; o IBS começa simbólico em 0,1%. Coloque faturamento e compras e veja a carga de 2026 e de 2027 lado a lado, com o reajuste de preço necessário para manter a margem.</p>
+    <div class="hero-meta">
+      <span>100% no navegador · nada é enviado</span>
+      <span>Grátis, sem cadastro</span>
+      <span>Base: LC 214/2025, TCU e Senado · 04/12/2026</span>
+    </div>
+  </section>
+
+  <div class="answer" id="answerBar" aria-live="polite">
+    <div class="big"><small>Impacto anual estimado</small><span id="ansDelta">+ R$ 15.990</span></div>
+    <div class="txt" id="ansText">Sua carga federal sobre o consumo passa de <b>R$ 72.150</b> (6,0% do faturamento) para <b>R$ 88.140</b> (7,3%) em 2027.</div>
+    <div class="chips-inline">
+      <span>CBS efetiva <b id="ansEff">7,3%</b></span>
+      <span>Reajuste de preço <b id="ansPrice">+1,3%</b></span>
+    </div>
+  </div>
+
+  <section class="section" id="calc">
+    <div class="calc-wrap">
+      <form class="card form-card" id="form" autocomplete="off" onsubmit="return false">
+        <h3>Os números da sua empresa</h3>
+
+        <div class="field">
+          <label for="rev">Faturamento anual (vendas de bens e serviços)</label>
+          <div class="inputbox"><span class="pre">R$</span><input type="number" id="rev" value="1200000" min="0" step="10000" inputmode="numeric"><span class="suf">/ano</span></div>
+          <div class="rangeRow"><input type="range" id="revR" min="100000" max="20000000" step="50000" value="1200000" aria-label="Faturamento anual"><span class="rangeVal" id="revV">R$ 1,2 mi</span></div>
+        </div>
+
+        <div class="field">
+          <label for="purch">Compras e despesas com direito a crédito</label>
+          <div class="inputbox"><span class="pre">R$</span><input type="number" id="purch" value="420000" min="0" step="10000" inputmode="numeric"><span class="suf">/ano</span></div>
+          <div class="rangeRow"><input type="range" id="purchR" min="0" max="1200000" step="10000" value="420000" aria-label="Compras com direito a crédito"><span class="rangeVal" id="purchV">R$ 420 mil</span></div>
+          <span class="hint">Só o que gera crédito: mercadorias para revenda, insumos, serviços tributados tomados. Folha de pagamento não gera crédito.</span>
+        </div>
+
+        <div class="field">
+          <label for="sector">Setor / regime diferenciado</label>
+          <select id="sector">
+            <option value="padrao">Padrão — comércio, indústria, serviços em geral (0%)</option>
+            <option value="prof">Profissão regulamentada — 30% de redução</option>
+            <option value="saude">Saúde, educação, alimentos, cultura — 60% de redução</option>
+            <option value="zero">Cesta Básica Nacional — alíquota zero</option>
+          </select>
+          <span class="hint" id="sectorHint">Alíquota cheia de CBS + IBS sobre as vendas.</span>
+        </div>
+
+        <div class="field">
+          <span class="lbl">Como você apura PIS/Cofins hoje</span>
+          <div class="seg" id="regimeSeg" role="group" aria-label="Regime de PIS e Cofins">
+            <button type="button" data-regime="nao" aria-pressed="true">Não cumulativo · 9,25%</button>
+            <button type="button" data-regime="cum" aria-pressed="false">Cumulativo · 3,65%</button>
+          </div>
+          <span class="hint" id="regimeHint">Lucro Real. Crédito de 9,25% sobre as compras informadas.</span>
+        </div>
+
+        <details class="adv">
+          <summary>Ajustar alíquotas de 2027 (avançado)</summary>
+          <div class="field mt16">
+            <label for="cbs">CBS padrão em 2027 (%)</label>
+            <div class="inputbox"><input type="number" id="cbs" value="11.2" min="0" max="30" step="0.1" inputmode="decimal"><span class="suf">%</span></div>
+            <span class="hint">Referência do TCU 11,3% − 0,1 p.p. do art. 347. O Senado fixa até 15/12/2026.</span>
+          </div>
+          <div class="field">
+            <label for="ibs">IBS em 2027 (%)</label>
+            <div class="inputbox"><input type="number" id="ibs" value="0.1" min="0" max="5" step="0.05" inputmode="decimal"><span class="suf">%</span></div>
+            <span class="hint">0,05% estadual + 0,05% municipal (art. 344).</span>
+          </div>
+        </details>
+      </form>
+
+      <div class="card result-card" id="resultCard">
+        <div class="result-head"><h3>Resultado</h3><span class="badge" id="regimeBadge">Não cumulativo</span></div>
+        <div class="result-body">
+          <div class="bigRow">
+            <div><div class="lbl">Carga em 2027</div><div class="num" id="rNew">R$ 88.140</div></div>
+            <div class="delta neg" id="rDeltaChip">+22,2% vs 2026</div>
+          </div>
+          <div class="rrow"><span class="k">2026 · PIS/Cofins sobre vendas</span><span class="v" id="rOldDebit">R$ 111.000</span></div>
+          <div class="rrow"><span class="k">2026 · crédito sobre compras</span><span class="v pos" id="rOldCredit">− R$ 38.850</span><div class="barline"><i id="barOldCredit" style="width:35%"></i></div></div>
+          <div class="rrow total"><span class="k">2026 · carga líquida</span><span class="v" id="rOldNet">R$ 72.150</span></div>
+
+          <div class="rrow" style="margin-top:10px"><span class="k">2027 · CBS sobre vendas</span><span class="v" id="rCbsDebit">R$ 134.400</span></div>
+          <div class="rrow"><span class="k">2027 · crédito de CBS</span><span class="v pos" id="rCbsCredit">− R$ 47.040</span><div class="barline alt"><i id="barCbsCredit" style="width:35%"></i></div></div>
+          <div class="rrow"><span class="k">2027 · IBS (0,1%)</span><span class="v" id="rIbsNet">R$ 780</span></div>
+          <div class="rrow total"><span class="k">2027 · carga líquida</span><span class="v" id="rNewNet">R$ 88.140</span></div>
+
+          <div class="rrow"><span class="k">Carga efetiva 2026 → 2027</span><span class="v" id="rEff">6,0% → 7,3%</span></div>
+          <div class="rrow"><span class="k">Reajuste médio de preço para manter a margem</span><span class="v" id="rPrice">+1,3%</span></div>
+          <p class="note" id="rNote">ICMS e ISS continuam iguais em 2027; a comparação é dos tributos federais sobre o consumo. Valores arredondados.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="two-col">
+      <div class="chart">
+        <h2 style="font-size:18px;margin:0 0 4px">2026 vs 2027</h2>
+        <p class="sub" style="margin-bottom:14px">Carga líquida anual, em R$.</p>
+        <svg id="barChart" viewBox="0 0 520 210" role="img" aria-labelledby="barTitle"><title id="barTitle">Comparação da carga tributária federal em 2026 e 2027</title></svg>
+        <div class="legend"><span><i style="background:var(--sub)"></i>2026 · PIS/Cofins</span><span><i style="background:var(--brand)"></i>2027 · CBS + IBS</span></div>
+      </div>
+      <div class="card">
+        <h2 style="font-size:18px;margin:0 0 8px">O ponto de equilíbrio</h2>
+        <p class="small" style="color:var(--sub);margin:0 0 12px">Quanto do faturamento precisaria estar em compras creditáveis para a carga de 2027 ficar igual à de 2026.</p>
+        <div class="bigRow" style="border:0;padding:0;margin:0">
+          <div><div class="lbl">Compras creditáveis necessárias</div><div class="num" id="rBreak">46,8%</div></div>
+        </div>
+        <div class="barline" style="height:12px;margin:10px 0 6px"><i id="barBreak" style="width:46.8%"></i></div>
+        <p class="small" style="color:var(--sub);margin:0" id="breakText">Hoje suas compras creditáveis equivalem a 35,0% do faturamento. Abaixo de 46,8%, a CBS pesa mais que o PIS/Cofins atual.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="setores">
+    <h2>Quanto muda em cada regime diferenciado</h2>
+    <p class="sub">Mesmo faturamento e mesmas compras, mudando só a redução de alíquota prevista na LC 214/2025.</p>
+    <div class="table-scroll">
+      <table class="tbl">
+        <thead><tr><th>Regime</th><th>Redução</th><th>Alíquota efetiva 2027</th><th>Carga 2027</th><th>vs 2026</th></tr></thead>
+        <tbody id="sectorBody"></tbody>
+      </table>
+    </div>
+    <p class="table-note">A redução de 30% vale para serviços de 18 profissões regulamentadas e exige sociedade com sócios habilitados, sem pessoa jurídica sócia. A de 60% depende do enquadramento do produto ou serviço nos anexos da lei. Alíquota zero só para os itens da cesta básica nacional.</p>
+  </section>
+
+  <section class="section">
+    <h2>O impacto em outros faturamentos</h2>
+    <p class="sub">Mantendo a mesma proporção de compras creditáveis e o regime escolhido.</p>
+    <div class="table-scroll">
+      <table class="tbl">
+        <thead><tr><th>Faturamento anual</th><th>Carga 2026</th><th>Carga 2027</th><th>Diferença</th><th>Efetiva 2027</th></tr></thead>
+        <tbody id="revBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Por que a conta muda tanto</h2>
+    <div class="kpi-grid">
+      <div class="kpi"><small>Alíquota nominal</small><b>3,65% → 11,2%</b><span>No cumulativo. No não cumulativo, 9,25% → 11,2%.</span></div>
+      <div class="kpi"><small>Crédito</small><b>Mais amplo</b><span>Quase toda aquisição tributada gera crédito, não só insumo.</span></div>
+      <div class="kpi"><small>Cálculo</small><b>Por fora</b><span>A CBS não integra a própria base, ao contrário do PIS/Cofins.</span></div>
+    </div>
+    <div class="prose mt16">
+      <p>A combinação explica por que duas empresas com o mesmo faturamento têm resultados opostos. Quem vende serviço com muita folha e pouca compra sente mais: a folha não gera crédito, e a alíquota sobe de 3,65% para 11,2%. Quem industrializa ou distribui, com compras tributadas altas, pode até sair no zero a zero ou pagar menos.</p>
+      <p>O número que importa não é a alíquota, é a <b>relação entre compras creditáveis e faturamento</b>. Acima do ponto de equilíbrio calculado acima, a reforma é neutra ou favorável. Abaixo, é aumento de carga — e o reajuste de preço indica quanto você precisaria subir para manter a margem líquida.</p>
+    </div>
+    <div class="callout warn"><b>Atenção ao crédito financeiro.</b> Na CBS, o crédito é vinculado à aquisição e ao efetivo pagamento do tributo na etapa anterior — não ao uso do bem no processo produtivo. Comprar de fornecedor que não destaca CBS (Simples, MEI, produtor rural não contribuinte) pode não gerar crédito. Revisar a cadeia de fornecedores é tão importante quanto revisar o preço.</div>
+  </section>
+
+  <section class="section" id="cronograma">
+    <h2>O cronograma da reforma</h2>
+    <p class="sub">O que muda em cada ano, do teste à substituição completa.</p>
+    <ol class="timeline">
+      <li class="now"><div class="yr">2026</div><div class="body"><b>Ano de teste</b>CBS de 0,9% e IBS de 0,1% aparecem na nota fiscal, mas quem cumpre as obrigações acessórias fica dispensado de recolher. PIS, Cofins, ICMS e ISS continuam integrais.</div></li>
+      <li><div class="yr">2027</div><div class="body"><b>A virada</b>PIS e Cofins são extintos. CBS entra a 11,2% (referência 11,3% menos 0,1 p.p.), IBS fica em 0,1%, IPI vai a zero (exceto Zona Franca de Manaus) e começa o Imposto Seletivo. ICMS e ISS seguem iguais.</div></li>
+      <li><div class="yr">2028</div><div class="body"><b>Segundo ano de transição</b>Mesmas alíquotas de CBS e IBS. É o ano para ajustar contratos, precificação e cadastro de fornecedores com dados reais.</div></li>
+      <li><div class="yr">2029</div><div class="body"><b>IBS começa a subir</b>ICMS e ISS caem 10% e o IBS entra com alíquota própria. A cada ano a redução aumenta.</div></li>
+      <li><div class="yr">2032</div><div class="body"><b>Último ano de ICMS/ISS</b>A redução chega a 40% e o IBS assume a maior parte.</div></li>
+      <li><div class="yr">2033</div><div class="body"><b>Modelo definitivo</b>ICMS e ISS são extintos e o IBS é cobrado na alíquota cheia, em paralelo à CBS.</div></li>
+    </ol>
+  </section>
+
+  <section class="section">
+    <h2>Checklist até 31/12/2026</h2>
+    <div class="two-col">
+      <div class="card">
+        <h3>Preço e contrato</h3>
+        <ul class="prose" style="margin:0;padding-left:20px">
+          <li>Recalcule a carga de cada produto ou serviço, não só a média da empresa.</li>
+          <li>Revise contratos com preço fechado: quem absorve a CBS?</li>
+          <li>Defina a política de reajuste e o momento de comunicar clientes.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Crédito e fornecedor</h3>
+        <ul class="prose" style="margin:0;padding-left:20px">
+          <li>Liste fornecedores que não destacam CBS e o crédito que você perde.</li>
+          <li>Separe compras de uso e consumo pessoal, que não geram crédito.</li>
+          <li>Prepare o cadastro para o split payment e para a nota técnica da CBS.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <h2>Perguntas frequentes</h2>
+    <p class="sub">As dúvidas que mais aparecem em dezembro de 2026.</p>
+    <details><summary>A CBS em 2027 será de 11,3% ou 11,2%?</summary><div class="ans"><p>A alíquota de referência calculada pelo TCU é <b>11,3%</b> (11,3468% arredondado). O art. 347 da LC 214/2025 manda reduzir 0,1 ponto percentual em 2027 e 2028, então a CBS padrão cobrada em 2027 é <b>11,2%</b>.</p><p>O Senado tem até 15/12/2026 para fixar a referência por resolução. Se não houver resolução até 22/12/2026, valem os 11,3% do TCU a partir de 1º/01/2027. O simulador permite trocar a alíquota no campo avançado.</p></div></details>
+    <details><summary>O PIS e a Cofins acabam quando?</summary><div class="ans"><p>Em <b>1º de janeiro de 2027</b>. PIS, PIS-Importação, Cofins e Cofins-Importação são extintos e substituídos pela CBS. O IPI também é reduzido a zero, exceto para produtos que concorrem com a Zona Franca de Manaus.</p><p>Em 2026 os tributos antigos ainda existem e são pagos integralmente; as alíquotas de 0,9% e 0,1% foram apenas teste.</p></div></details>
+    <details><summary>Por que 11,2% não significa 11,2% de carga?</summary><div class="ans"><p>Porque a CBS é não cumulativa e calculada “por fora”: você debita 11,2% sobre as vendas e credita o mesmo tributo pago nas compras. Se as compras creditáveis são 35% do faturamento, a carga líquida fica em torno de 7,3%.</p><p>O PIS/Cofins cumulativo (3,65%) não dá crédito, e o não cumulativo (9,25%) tem créditos mais restritos. Por isso o resultado depende da estrutura de custos, não só da alíquota.</p></div></details>
+    <details><summary>O que são as reduções de 30% e 60%?</summary><div class="ans"><p>O art. 127 reduz 30% para serviços de profissões intelectuais regulamentadas (advogados, contadores, engenheiros, médicos veterinários e outros 14 conselhos), se a sociedade cumprir os requisitos. O art. 128 reduz 60% para educação, saúde, dispositivos médicos, medicamentos, alimentos, higiene de baixa renda, insumos agropecuários, cultura e desporto, entre outros. A cesta básica tem alíquota zero (art. 125).</p></div></details>
+    <details><summary>E o ICMS e o ISS em 2027?</summary><div class="ans"><p>Continuam iguais em 2027 e 2028. Nesses dois anos o IBS é cobrado em 0,1% (0,05% estadual + 0,05% municipal) e o ICMS/ISS seguem integrais. A substituição gradual começa em 2029 e termina em 2033.</p><p>Por isso a comparação aqui é dos tributos federais sobre o consumo: ICMS e ISS são iguais nos dois anos e não mudam a diferença.</p></div></details>
+    <details><summary>Minha empresa é do Simples Nacional. Serve para mim?</summary><div class="ans"><p>Este simulador foi feito para Lucro Real e Lucro Presumido. O Simples tem regime próprio na reforma (LC 214/2025, arts. 41-A e seguintes), com IBS e CBS dentro do DAS e opção de recolhimento por fora. As alíquotas da transição ainda dependem de regulamentação do CGSN, então não são simuladas aqui.</p></div></details>
+    <details><summary>O que é o Imposto Seletivo?</summary><div class="ans"><p>É um tributo federal novo, cobrado a partir de 2027 sobre bens e serviços prejudiciais à saúde ou ao meio ambiente: cigarros, bebidas alcoólicas, bebidas açucaradas, veículos, embarcações, aeronaves e apostas, entre outros. Tem alíquota específica por produto e é cobrado uma única vez na cadeia. Não entra neste cálculo.</p></div></details>
+    <details><summary>O crédito da CBS é sempre integral?</summary><div class="ans"><p>Não. A lei permite crédito sobre quase todas as aquisições tributadas, mas veda o crédito de bens e serviços de uso ou consumo pessoal, de aquisições sem destaque do tributo e de algumas operações específicas. O campo “compras com direito a crédito” deve receber só o que realmente gera crédito.</p></div></details>
+    <details><summary>Como funciona o split payment em 2027?</summary><div class="ans"><p>No split payment, o IBS e a CBS são separados no momento do pagamento: o tributo é retido e recolhido automaticamente, em vez de o fornecedor receber tudo e pagar depois. A LC 214/2025 prevê implementação gradual a partir de 2027, com regulamentação do Comitê Gestor do IBS e da Receita Federal. O efeito é de fluxo de caixa, não de alíquota.</p></div></details>
+    <details><summary>Este simulador substitui meu contador?</summary><div class="ans"><p>Não. É uma estimativa de planejamento com premissas simplificadas: receita e compras constantes, mesma alíquota para todas as operações e crédito integral no que foi marcado como creditável. Empresas reais têm mix de produtos, benefícios, créditos presumidos e regras de transição. Use o número para conversar com seu contador — não como apuração fiscal.</p></div></details>
+  </section>
+
+  <section class="section">
+    <div class="sources">
+      <h3>Fontes e base legal <span class="src-date">verificado em 04/12/2026</span></h3>
+      <ul>
+        <li>Lei Complementar nº 214/2025 — <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" rel="noopener nofollow" target="_blank">texto integral</a> (arts. 125, 127, 128, 343, 344, 346, 347 e 349).</li>
+        <li>TCU, Acórdão nº 2.933/2026 — alíquota de referência da CBS de 11,3468% (11,3%), aprovada em 28/10/2026 — <a href="https://portal.tcu.gov.br/imprensa/noticias/presidente-do-tcu-entrega-ao-senado-acordao-sobre-aliquota-de-referencia-da-cbs" rel="noopener nofollow" target="_blank">portal.tcu.gov.br</a>.</li>
+        <li>Senado Federal — prazo de 15/12/2026 e aplicação do cálculo do TCU a partir de 22/12/2026 — <a href="https://www12.senado.leg.br/noticias/materias/2026/10/28/reforma-tributaria-tcu-calcula-aliquota-da-cbs-em-11-3-para-2027" rel="noopener nofollow" target="_blank">Senado Notícias</a>.</li>
+        <li>Receita Federal — Comunicado conjunto RFB/CGIBS de 02/12/2025 sobre a dispensa de recolhimento em 2026.</li>
+        <li>Alíquotas de PIS/Cofins: 0,65% + 3,00% (cumulativo) e 1,65% + 7,60% (não cumulativo), Lei nº 10.637/2002 e Lei nº 10.833/2003.</li>
+      </ul>
+      <p style="margin-top:10px">Este site não é consultoria tributária. Os cálculos são estimativas e podem divergir da apuração real. Confirme com um contador antes de tomar decisões de preço, contrato ou regime.</p>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot">
+        <div class="foot-brand"><span class="brand-mark">BR</span> Simulador 2027</div>
+        <p>Uma calculadora gratuita para entender a transição da CBS e do IBS. Todos os números ficam no seu navegador; nada é enviado ou armazenado.</p>
+        <p><a href="privacy.html">Privacidade e cookies</a></p>
+      </div>
+      <div class="foot">
+        <h4>Nesta página</h4>
+        <ul>
+          <li><a href="#calc">Simulador</a></li>
+          <li><a href="#setores">Regimes diferenciados</a></li>
+          <li><a href="#cronograma">Cronograma 2026–2033</a></li>
+          <li><a href="#faq">Perguntas frequentes</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h4>Outras ferramentas</h4>
+        <ul>
+          <li><a href="https://jwrkh0943-ctrl.github.io/">Todas as calculadoras gratuitas</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/br-calc/sitemap.xml">Mapa do site</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 Simulador 2027. Ferramenta independente, sem vínculo com o governo federal, o TCU ou o Senado. Alíquotas e datas sujeitas a alteração até a publicação da resolução do Senado.</div>
+  </div>
+</footer>
+
+<script src="calc.js"></script>
+<script>
+(function(){
+  'use strict';
+  var $ = function(id){ return document.getElementById(id); };
+  var fmt0 = new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+  var fmt2 = new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',minimumFractionDigits:2,maximumFractionDigits:2});
+  var pct1 = function(v){ return (v*100).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})+'%'; };
+  var compact = function(v){
+    if (v >= 1000000) return 'R$ ' + (v/1000000).toLocaleString('pt-BR',{maximumFractionDigits:1}) + ' mi';
+    if (v >= 1000) return 'R$ ' + (v/1000).toLocaleString('pt-BR',{maximumFractionDigits:0}) + ' mil';
+    return fmt0.format(v);
+  };
+
+  var state = { regime:'nao' };
+
+  function val(id){ var v = parseFloat($(id).value); return isFinite(v) ? v : 0; }
+
+  function read(){
+    var sector = $('sector').value;
+    var reduction = sector === 'prof' ? 0.30 : sector === 'saude' ? 0.60 : sector === 'zero' ? 1 : 0;
+    return {
+      revenue: val('rev'), purchases: Math.min(val('purch'), val('rev')), reduction: reduction,
+      regime: state.regime, cbsRate: val('cbs'), ibsRate: val('ibs')
+    };
+  }
+
+  function render(){
+    var o = read();
+    var r = BRCalc.calc(o);
+
+    $('ansDelta').textContent = (r.delta >= 0 ? '+ ' : '− ') + fmt0.format(Math.abs(r.delta));
+    $('ansText').innerHTML = 'Sua carga federal sobre o consumo passa de <b>' + fmt0.format(r.oldNet) + '</b> (' + pct1(r.oldEff) + ' do faturamento) para <b>' + fmt0.format(r.newNet) + '</b> (' + pct1(r.newEff) + ') em 2027.';
+    $('ansEff').textContent = pct1(r.newEff);
+    $('ansPrice').textContent = (r.priceAdjust >= 0 ? '+' : '') + pct1(r.priceAdjust);
+    var bar = $('answerBar');
+    bar.classList.toggle('neg', r.delta > 0.5);
+    bar.classList.toggle('pos', r.delta < -0.5);
+
+    $('rNew').textContent = fmt0.format(r.newNet);
+    var chip = $('rDeltaChip');
+    chip.textContent = (r.delta >= 0 ? '+' : '−') + pct1(Math.abs(r.deltaPct === null ? 0 : r.deltaPct)) + ' vs 2026';
+    chip.className = 'delta ' + (r.delta >= 0 ? 'neg' : 'pos');
+    $('regimeBadge').textContent = state.regime === 'nao' ? 'Não cumulativo' : 'Cumulativo';
+
+    $('rOldDebit').textContent = fmt2.format(r.oldDebit);
+    $('rOldCredit').textContent = '− ' + fmt2.format(r.oldCredit);
+    $('rOldNet').textContent = fmt2.format(r.oldNet);
+    $('rCbsDebit').textContent = fmt2.format(r.cbsDebit);
+    $('rCbsCredit').textContent = '− ' + fmt2.format(r.cbsCredit);
+    $('rIbsNet').textContent = fmt2.format(r.ibsNet);
+    $('rNewNet').textContent = fmt2.format(r.newNet);
+    $('rEff').textContent = pct1(r.oldEff) + ' → ' + pct1(r.newEff);
+    $('rPrice').textContent = (r.priceAdjust >= 0 ? '+' : '') + pct1(r.priceAdjust);
+
+    var max = Math.max(r.oldNet, r.newNet, 1);
+    $('barOldCredit').style.width = Math.round(r.oldCredit / max * 100) + '%';
+    $('barCbsCredit').style.width = Math.round(r.cbsCredit / max * 100) + '%';
+
+    $('rNote').textContent = state.regime === 'cum'
+      ? 'No cumulativo não há crédito de PIS/Cofins; por isso a comparação parte de 3,65% sobre o faturamento. ICMS e ISS continuam iguais em 2027.'
+      : 'Crédito de 9,25% sobre as compras informadas. ICMS e ISS continuam iguais em 2027; a comparação é dos tributos federais sobre o consumo.';
+
+    // break-even
+    var be = r.breakEvenShare === null ? 0 : r.breakEvenShare;
+    $('rBreak').textContent = pct1(be);
+    $('barBreak').style.width = Math.max(2, Math.round(be*100)) + '%';
+    var share = r.revenue > 0 ? r.purchases / r.revenue : 0;
+    $('breakText').textContent = 'Hoje suas compras creditáveis equivalem a ' + pct1(share) + ' do faturamento. ' +
+      (share >= be ? 'Acima do ponto de equilíbrio: a CBS tende a ser neutra ou favorável.' : 'Abaixo de ' + pct1(be) + ', a CBS pesa mais que o PIS/Cofins atual.');
+
+    // chart
+    drawChart(r);
+
+    // sector table
+    var rows = BRCalc.SECTORS.map(function(s){
+      var x = BRCalc.calc({revenue:r.revenue,purchases:r.purchases,reduction:s.reduction,regime:state.regime,cbsRate:r.cbsRate*100,ibsRate:r.ibsRate*100});
+      return { label:s.label, reduction:s.reduction, eff:x.newEff, net:x.newNet, delta:x.delta };
+    });
+    $('sectorBody').innerHTML = rows.map(function(x){
+      return '<tr><td>' + x.label + '</td><td>' + (x.reduction === 0 ? '—' : '−' + (x.reduction*100) + '%') + '</td><td>' + pct1(x.eff) + '</td><td>' + fmt0.format(x.net) + '</td><td class="' + (x.delta > 0.5 ? 'neg' : 'pos') + '">' + (x.delta >= 0 ? '+' : '−') + fmt0.format(Math.abs(x.delta)) + '</td></tr>';
+    }).join('');
+
+    // revenue table
+    var levels = [500000, 1000000, 2000000, 5000000, 10000000];
+    if (r.revenue > 0 && levels.indexOf(r.revenue) < 0) { levels.push(r.revenue); levels.sort(function(a,b){return a-b;}); }
+    $('revBody').innerHTML = levels.map(function(rev){
+      var x = BRCalc.atRevenue(r, rev);
+      return '<tr' + (Math.abs(rev - r.revenue) < 1 ? ' class="hl"' : '') + '><td>' + compact(rev) + '</td><td>' + fmt0.format(x.oldNet) + '</td><td>' + fmt0.format(x.newNet) + '</td><td class="' + (x.delta > 0.5 ? 'neg' : 'pos') + '">' + (x.delta >= 0 ? '+' : '−') + fmt0.format(Math.abs(x.delta)) + '</td><td>' + pct1(x.newEff) + '</td></tr>';
+    }).join('');
+
+    // sync ranges
+    $('revR').value = Math.min(20000000, Math.max(100000, r.revenue));
+    $('revV').textContent = compact(r.revenue);
+    $('purchR').max = String(Math.max(100000, r.revenue));
+    $('purchR').value = r.purchases;
+    $('purchV').textContent = compact(r.purchases);
+
+    // hints
+    var hints = {
+      padrao:'Alíquota cheia de CBS + IBS sobre as vendas.',
+      prof:'30% de redução (art. 127). Ainda 70% da alíquota cheia.',
+      saude:'60% de redução (art. 128). Ainda 40% da alíquota cheia.',
+      zero:'Alíquota zero (art. 125). A CBS e o IBS não incidem sobre a venda.'
+    };
+    $('sectorHint').textContent = hints[$('sector').value];
+    $('regimeHint').textContent = state.regime === 'nao'
+      ? 'Lucro Real. Crédito de 9,25% sobre as compras informadas.'
+      : 'Lucro Presumido. Sem crédito de PIS/Cofins, mas a CBS de 2027 dará crédito sobre as compras.';
+
+    // URL
+    try {
+      var q = new URLSearchParams(location.search);
+      if (q.get('rev') || q.get('purch') || q.get('setor') || q.get('regime')) {
+        var u = new URL(location.href);
+        u.searchParams.set('rev', String(Math.round(r.revenue)));
+        u.searchParams.set('purch', String(Math.round(r.purchases)));
+        u.searchParams.set('setor', $('sector').value);
+        u.searchParams.set('regime', state.regime);
+        history.replaceState(null,'',u);
+      }
+    } catch(e){}
+  }
+
+  function drawChart(r){
+    var svg = $('barChart');
+    var W = 520, H = 210, x0 = 150, maxW = 330;
+    var max = Math.max(r.oldNet, r.newNet, 1);
+    var w1 = Math.round(r.oldNet/max*maxW), w2 = Math.round(r.newNet/max*maxW);
+    var bars = [
+      {y:52,h:44,label:'2026',sub:'PIS + Cofins',v:r.oldNet,w:w1,fill:'var(--sub)'},
+      {y:128,h:44,label:'2027',sub:'CBS 11,2% + IBS',v:r.newNet,w:w2,fill:'var(--brand)'}
+    ];
+    var s = '';
+    bars.forEach(function(b){
+      s += '<text x="0" y="' + (b.y+13) + '" font-size="13" font-weight="700" fill="var(--ink)">' + b.label + '</text>';
+      s += '<text x="0" y="' + (b.y+30) + '" font-size="10.5" fill="var(--sub)">' + b.sub + '</text>';
+      s += '<rect x="' + x0 + '" y="' + b.y + '" width="' + maxW + '" height="' + b.h + '" rx="7" fill="var(--bg)"></rect>';
+      s += '<rect x="' + x0 + '" y="' + b.y + '" width="' + Math.max(3,b.w) + '" height="' + b.h + '" rx="7" fill="' + b.fill + '"></rect>';
+      s += '<text x="' + (x0 + Math.max(3,b.w) + 8) + '" y="' + (b.y+27) + '" font-size="12.5" font-weight="800" fill="var(--ink)">' + fmt0.format(b.v) + '</text>';
+    });
+    s += '<line x1="' + x0 + '" y1="24" x2="' + x0 + '" y2="190" stroke="var(--line)"></line>';
+    s += '<text x="' + x0 + '" y="205" font-size="10.5" fill="var(--sub)">Carga líquida anual · R$</text>';
+    svg.innerHTML = s;
+  }
+
+  // events
+  ['rev','purch','cbs','ibs'].forEach(function(id){ $(id).addEventListener('input', render); });
+  $('sector').addEventListener('change', render);
+  $('revR').addEventListener('input', function(){ $('rev').value = this.value; render(); });
+  $('purchR').addEventListener('input', function(){ $('purch').value = this.value; render(); });
+  Array.prototype.forEach.call(document.querySelectorAll('#regimeSeg button'), function(b){
+    b.addEventListener('click', function(){
+      state.regime = b.getAttribute('data-regime');
+      Array.prototype.forEach.call(document.querySelectorAll('#regimeSeg button'), function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      render();
+    });
+  });
+  // clamp purchases on blur
+  $('purch').addEventListener('blur', function(){
+    if (val('purch') > val('rev')) { this.value = val('rev'); render(); }
+  });
+
+  // URL params
+  (function(){
+    try {
+      var q = new URLSearchParams(location.search);
+      if (q.get('rev')) $('rev').value = q.get('rev');
+      if (q.get('purch')) $('purch').value = q.get('purch');
+      if (q.get('setor')) $('sector').value = q.get('setor');
+      if (q.get('regime') === 'cum') {
+        state.regime = 'cum';
+        Array.prototype.forEach.call(document.querySelectorAll('#regimeSeg button'), function(x){ x.setAttribute('aria-pressed', x.getAttribute('data-regime') === 'cum' ? 'true' : 'false'); });
+      }
+    } catch(e){}
+  })();
+
+  render();
+})();
+</script>
+<script async src="https://jwrkh0943-ctrl.github.io/ga4.js"></script>
+<script src="https://jwrkh0943-ctrl.github.io/report-share.js"
+  data-lang="pt"
+  data-report-target="#resultCard"
+  data-cta-href="https://jwrkh0943-ctrl.github.io/"
+  data-cta-label="Ver outras calculadoras grátis"
+  data-cta-note="Ferramentas de imposto e salário em 12 países"></script>
+</body>
+</html>
