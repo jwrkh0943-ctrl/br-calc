@@ -17,22 +17,22 @@ button{font:inherit}
 body.theme-br{
   --bg:#f4f7f3;--paper:#ffffff;--ink:#14211a;--sub:#56645b;--line:#dfe7e0;
   --brand:#146b45;--brand-2:#0f5637;--brand-soft:#e6f2ea;--accent:#f2c200;--accent-ink:#3a2f00;
-  --good:#0f7a52;--bad:#b3261e;--warn:#8a5a00;--focus:#2f9e6b;
+  --good:#0f7a52;--bad:#b3261e;--warn:#8a5a00;--focus:#2f9e6b;--hl:#f2c200;
 }
 body.theme-se{
   --bg:#f3f6fa;--paper:#ffffff;--ink:#131c2b;--sub:#556074;--line:#dfe5ee;
   --brand:#1c4f8c;--brand-2:#153c6b;--brand-soft:#e7eff9;--accent:#f5c518;--accent-ink:#3a3000;
-  --good:#0e6b4f;--bad:#a8321f;--warn:#8a5a00;--focus:#3a7bd5;
+  --good:#0e6b4f;--bad:#a8321f;--warn:#8a5a00;--focus:#3a7bd5;--hl:#f5c518;
 }
 body.theme-sg{
   --bg:#f7f4f4;--paper:#ffffff;--ink:#1d1616;--sub:#685b5b;--line:#e8e0e0;
   --brand:#a92a2f;--brand-2:#861f24;--brand-soft:#f8e9ea;--accent:#1f6f5c;--accent-ink:#ffffff;
-  --good:#0f6b4f;--bad:#b3261e;--warn:#8a5a00;--focus:#cf4a4f;
+  --good:#0f6b4f;--bad:#b3261e;--warn:#8a5a00;--focus:#cf4a4f;--hl:#f2c4c6;
 }
 body.theme-dk{
   --bg:#f6f3f3;--paper:#ffffff;--ink:#1b1616;--sub:#655a5a;--line:#e7dede;
   --brand:#a51c30;--brand-2:#831526;--brand-soft:#f9e8eb;--accent:#234a7a;--accent-ink:#ffffff;
-  --good:#0f6b4f;--bad:#b3261e;--warn:#8a4b00;--focus:#c3394d;
+  --good:#0f6b4f;--bad:#b3261e;--warn:#8a4b00;--focus:#c3394d;--hl:#cdd9ea;
 }
 :root{
   --radius:18px;--radius-sm:12px;
@@ -75,7 +75,7 @@ main{padding-bottom:40px}
 .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);flex:none;box-shadow:0 0 0 3px rgba(0,0,0,.05)}
 h1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
   font-size:clamp(28px,4.8vw,46px);line-height:1.18;letter-spacing:-.022em;margin:0 0 14px;font-weight:700}
-h1 .hl{background:linear-gradient(transparent 80%,var(--accent) 80%,var(--accent) 96%,transparent 96%);padding:0 2px}
+h1 .hl{background:linear-gradient(transparent 80%,var(--hl,var(--accent)) 80%,var(--hl,var(--accent)) 96%,transparent 96%);padding:0 2px}
 h1 .nw{white-space:nowrap}
 .lede{color:var(--sub);font-size:16.5px;margin:0 0 18px;max-width:44em;line-height:1.7}
 .hero-meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--sub);font-size:13px}
