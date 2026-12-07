@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Três empresas na virada da CBS: comércio, serviço regulamentado e clínica, conta por conta</title>
+<meta name="description" content="Exemplos calculados da carga de PIS/Cofins em 2026 contra CBS e IBS em 2027, com receita, compras, crédito e alíquota reduzida — os mesmos números do simulador, linha por linha.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#146b45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23146b45'/%3E%3Ctext x='32' y='43' font-size='24' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3EBR%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* guide pages: minimal additions, safe on every subsite */
+.g-hero{padding:34px 0 6px}
+.g-hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.18;letter-spacing:-.02em;margin:.28em 0 .4em}
+.g-hero .lede{font-size:17px;line-height:1.62;max-width:62ch}
+.g-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.g-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.55;display:inline-block}
+.g-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.g-nav a{display:inline-block;font-size:13px;font-weight:650;text-decoration:none;border:1px solid rgba(128,128,128,.4);border-radius:999px;padding:7px 13px;color:inherit}
+.g-nav a[aria-current="page"]{background:rgba(128,128,128,.14);font-weight:800}
+.g-sec{padding:26px 0 8px;border-top:1px solid rgba(128,128,128,.22);margin-top:26px}
+.g-sec h2{font-size:clamp(21px,3vw,27px);line-height:1.25;letter-spacing:-.01em;margin:0 0 .5em}
+.g-sec h3{font-size:17.5px;margin:1.5em 0 .4em}
+.g-sec p,.g-sec li{line-height:1.72;font-size:16px}
+.g-sec p{margin:.7em 0}
+.g-prose{max-width:74ch}
+.g-tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+.g-tbl th,.g-tbl td{border:1px solid rgba(128,128,128,.32);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.5}
+.g-tbl th{background:rgba(128,128,128,.10);font-weight:750}
+.g-tbl td.r,.g-tbl th.r{text-align:right;font-variant-numeric:tabular-nums}
+.g-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.g-note{border-left:4px solid currentColor;background:rgba(128,128,128,.07);border-radius:0 10px 10px 0;padding:12px 16px;margin:16px 0;font-size:15px;line-height:1.65}
+.g-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:14px 0}
+.g-kv>div{border:1px solid rgba(128,128,128,.3);border-radius:12px;padding:12px 14px}
+.g-kv .t{font-size:11.5px;font-weight:750;letter-spacing:.05em;text-transform:uppercase;opacity:.75}
+.g-kv .v{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.g-kv .n{font-size:12.5px;opacity:.8;margin-top:3px;line-height:1.45}
+.g-faq detail,.g-faq details{border-bottom:1px solid rgba(128,128,128,.25);padding:12px 0}
+.g-faq summary{font-weight:700;cursor:pointer;font-size:16px;line-height:1.45}
+.g-faq details p{margin:.55em 0 0;font-size:15.5px;line-height:1.68}
+.g-src{list-style:none;padding:0;margin:12px 0}
+.g-src li{padding:9px 0 9px 0;border-bottom:1px dashed rgba(128,128,128,.3);font-size:14.5px;line-height:1.6}
+.g-src a{word-break:break-word}
+.g-small{font-size:13px;line-height:1.6;opacity:.82}
+.g-cta{display:inline-block;margin:6px 8px 0 0;padding:11px 18px;border-radius:999px;background:currentColor;text-decoration:none;font-weight:750;font-size:15px}
+.g-cta span{color:#fff;mix-blend-mode:normal}
+.g-step{counter-reset:s;list-style:none;padding:0;margin:12px 0}
+.g-step>li{position:relative;padding:0 0 14px 42px;counter-increment:s;font-size:15.5px;line-height:1.65}
+.g-step>li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:rgba(128,128,128,.16);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
+</style>
+</head>
+<body class="theme-br">
+
+<a class="skip" href="./#calc">Ir para o simulador</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">BR</span><span>Simulador 2027<small>Reforma tributária · CBS &amp; IBS</small></span></a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="./#calc" aria-current="page">Simulador</a>
+      <a href="./#setores" class="opt">Setores</a>
+      <a href="./#cronograma" class="opt">Cronograma</a>
+      <a href="./#faq">Dúvidas</a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+<div class="wrap">
+<section class="g-hero">
+  <span class="g-eyebrow"><span class="dot"></span>Brasil · Exemplos calculados · 7 de dezembro de 2026</span>
+  <h1>Três empresas na virada da CBS, conta por conta</h1>
+  <p class="lede">Todos os números abaixo saem do mesmo motor que roda o <a href="./">simulador</a>, com alíquota de CBS de 11,2% e IBS de 0,1% — a hipótese de referência de 11,3% menos 0,1 ponto do art. 347. Se o Senado fixar outro percentual, o sentido dos exemplos não muda: o que muda é o tamanho da diferença.</p>
+  <nav class="g-nav" aria-label="Páginas do guia">
+    <a href="./">Simulador</a>
+    <a href="./cbs-2027-guia.html">Guia da CBS</a>
+    <a href="./cbs-2027-exemplos.html" aria-current="page">Exemplos calculados</a>
+    <a href="./cbs-2027-duvidas.html">Dúvidas</a>
+  </nav>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Caso 1 — Comércio: receita de R$ 1 milhão, compras de R$ 400 mil</h2>
+  <p>Uma loja no regime não cumulativo, com 40% da receita em mercadorias compradas com direito a crédito. É o caso mais comum e o que mostra por que o ponto de equilíbrio fica perto da metade da receita.</p>
+  <h3>2026 — PIS e Cofins não cumulativos a 9,25%</h3>
+  <ol class="g-step">
+    <li>Débito sobre a receita: R$ 1.000.000,00 × 9,25% = <b>R$ 92.500,00</b>.</li>
+    <li>Crédito sobre as compras: R$ 400.000,00 × 9,25% = <b>R$ 37.000,00</b>.</li>
+    <li>Líquido a recolher: R$ 92.500,00 − R$ 37.000,00 = <b>R$ 55.500,00</b>, ou 5,55% da receita.</li>
+  </ol>
+  <h3>2027 — CBS a 11,2% e IBS a 0,1%</h3>
+  <ol class="g-step">
+    <li>CBS sobre a receita: R$ 1.000.000,00 × 11,2% = <b>R$ 112.000,00</b>.</li>
+    <li>Crédito de CBS nas compras: R$ 400.000,00 × 11,2% = <b>R$ 44.800,00</b>.</li>
+    <li>CBS líquida: <b>R$ 67.200,00</b>.</li>
+    <li>IBS sobre a receita: R$ 1.000.000,00 × 0,1% = <b>R$ 1.000,00</b>; crédito de R$ 400,00; líquido <b>R$ 600,00</b>.</li>
+    <li>Total 2027: R$ 67.200,00 + R$ 600,00 = <b>R$ 67.800,00</b>, ou 6,78% da receita.</li>
+  </ol>
+  <p>A diferença é de <b>R$ 12.300,00 a mais por ano</b> (+22,2%), ou R$ 1.025,00 por mês. O ponto de equilíbrio — a fração de compras que tornaria 2026 e 2027 iguais — é de <b>50,9% da receita</b>. Com 40% de compras, a loja fica do lado errado da linha por 11 pontos percentuais. Com 55% de compras, a mesma empresa já sairia pagando menos em 2027.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Caso 2 — Serviço regulamentado: receita de R$ 1,2 milhão, compras de R$ 300 mil</h2>
+  <p>Uma sociedade de advogados ou de contadores, com os sócios habilitados e sem sócio pessoa jurídica, o que garante a redução de 30% do art. 127. A folha é o maior custo e não gera crédito.</p>
+  <h3>2026 — PIS e Cofins não cumulativos</h3>
+  <ol class="g-step">
+    <li>Débito: R$ 1.200.000,00 × 9,25% = <b>R$ 111.000,00</b>.</li>
+    <li>Crédito: R$ 300.000,00 × 9,25% = <b>R$ 27.750,00</b>.</li>
+    <li>Líquido: <b>R$ 83.250,00</b>, ou 6,94% da receita.</li>
+  </ol>
+  <h3>2027 — alíquota reduzida em 30%</h3>
+  <ol class="g-step">
+    <li>CBS reduzida: 11,2% × 70% = <b>7,84%</b>. Débito de R$ 1.200.000,00 × 7,84% = <b>R$ 94.080,00</b>.</li>
+    <li>Crédito de CBS: R$ 300.000,00 × 11,2% = <b>R$ 33.600,00</b> — a alíquota cheia, porque o crédito segue o tributo cobrado pelo fornecedor.</li>
+    <li>CBS líquida: <b>R$ 60.480,00</b>.</li>
+    <li>IBS reduzido: 0,1% × 70% = 0,07%. Débito de R$ 840,00, crédito de R$ 300,00, líquido <b>R$ 540,00</b>.</li>
+    <li>Total 2027: <b>R$ 61.020,00</b>, ou 5,08% da receita.</li>
+  </ol>
+  <p>Aqui a reforma <b>reduz</b> a carga em R$ 22.230,00 por ano (−26,7%). O motivo não é a alíquota: é a combinação de uma saída a 7,84% com um crédito de 11,2%. Quanto mais o escritório compra material, software e serviços de terceiros, maior fica essa vantagem.</p>
+  <div class="g-note"><b>O mesmo escritório sem a redução.</b> Se a sociedade não cumprir os requisitos do art. 127, § 1º, II — por exemplo, por ter sócio pessoa jurídica ou por prestar atividade fora das habilitações dos sócios — a saída volta a 11,2%. A conta fica: CBS de R$ 134.400,00 menos R$ 33.600,00 de crédito = R$ 100.800,00, mais IBS de R$ 1.200,00 menos R$ 300,00 = R$ 900,00. Total <b>R$ 101.700,00</b>, ou <b>R$ 18.450,00 a mais</b> que em 2026 (+22,2%). Entre um caso e outro há R$ 40.680,00 por ano decididos pelo enquadramento, não pela alíquota.</div>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Caso 3 — Clínica com redução de 60%: receita de R$ 600 mil, compras de R$ 180 mil</h2>
+  <p>Serviços de saúde listados no Anexo III da LC 214 têm redução de 60% nas duas alíquotas. É o caso em que o crédito pode superar o débito.</p>
+  <h3>2026</h3>
+  <ol class="g-step">
+    <li>Débito: R$ 600.000,00 × 9,25% = <b>R$ 55.500,00</b>.</li>
+    <li>Crédito: R$ 180.000,00 × 9,25% = <b>R$ 16.650,00</b>.</li>
+    <li>Líquido: <b>R$ 38.850,00</b>, ou 6,48% da receita.</li>
+  </ol>
+  <h3>2027 — saída a 40% da alíquota</h3>
+  <ol class="g-step">
+    <li>CBS reduzida: 11,2% × 40% = <b>4,48%</b>. Débito de <b>R$ 26.880,00</b>.</li>
+    <li>Crédito de CBS: R$ 180.000,00 × 11,2% = <b>R$ 20.160,00</b>.</li>
+    <li>CBS líquida: <b>R$ 6.720,00</b>. IBS reduzido a 0,04%: débito de R$ 240,00, crédito de R$ 180,00, líquido R$ 60,00.</li>
+    <li>Total 2027: <b>R$ 6.780,00</b>, ou 1,13% da receita — R$ 32.070,00 menos que em 2026 (−82,5%).</li>
+  </ol>
+  <p>O resultado parece bom demais, e é bom de fato, mas com uma ressalva importante: a clínica continua pagando 9,25% de PIS/Cofins sobre as compras de 2026 que viraram insumo de 2027, e essa troca de regime de crédito é justamente onde aparecem as autuações. Guarde a nota de cada compra.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Os quatro casos numa tabela</h2>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Perfil</th><th class="r">Receita</th><th class="r">Compras</th><th class="r">2026</th><th class="r">2027</th><th class="r">Diferença</th><th class="r">Equilíbrio</th></tr></thead>
+    <tbody>
+      <tr><td>Comércio, não cumulativo</td><td class="r">1.000.000</td><td class="r">400.000</td><td class="r">55.500</td><td class="r">67.800</td><td class="r">+12.300 (+22,2%)</td><td class="r">50,9%</td></tr>
+      <tr><td>Serviço regulamentado, redução 30%</td><td class="r">1.200.000</td><td class="r">300.000</td><td class="r">83.250</td><td class="r">61.020</td><td class="r">−22.230 (−26,7%)</td><td class="r">8,6%</td></tr>
+      <tr><td>Mesmo serviço, sem redução</td><td class="r">1.200.000</td><td class="r">300.000</td><td class="r">83.250</td><td class="r">101.700</td><td class="r">+18.450 (+22,2%)</td><td class="r">38,6%</td></tr>
+      <tr><td>Clínica, redução 60%</td><td class="r">600.000</td><td class="r">180.000</td><td class="r">38.850</td><td class="r">6.780</td><td class="r">−32.070 (−82,5%)</td><td class="r">0%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="g-small">Valores em reais, por ano. "Equilíbrio" é a fração da receita em compras com crédito que igualaria a carga dos dois anos, calculada pelo simulador com as mesmas premissas. Nos casos com redução de 60%, o equilíbrio é zero porque mesmo sem compra alguma a carga de 2027 já é menor.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>O que esses números ensinam</h2>
+  <p>Primeiro: a alíquota nominal não decide nada sozinha. O comércio com 40% de compras paga mais; a clínica com 30% de compras e redução de 60% paga muito menos; o escritório sem enquadramento paga mais do que o escritório enquadrado, com a mesma receita e as mesmas compras.</p>
+  <p>Segundo: o ponto de equilíbrio é a ferramenta de conversa com o cliente. Dizer "sua alíquota vai de 9,25% para 11,2%" está correto e é inútil. Dizer "sua carga só não sobe se 51% da sua receita for compra com crédito, e hoje é 40%" transforma a reforma em decisão de compra, de preço e de enquadramento.</p>
+  <p>Terceiro: a premissa de alíquota precisa ser testada. Rode o <a href="./">simulador</a> com 11,2% hoje e com 9,21% e 12,5% para ver a faixa. O que muda é o tamanho da diferença; o sinal, na maioria dos casos, vem do crédito.</p>
+</section>
+</div>
+</main>
+
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot">
+        <div class="foot-brand"><span class="brand-mark">BR</span> Simulador 2027</div>
+        <p>Uma calculadora gratuita para entender a transição da CBS e do IBS. Todos os números ficam no seu navegador; nada é enviado ou armazenado.</p>
+        <p><a href="privacy.html">Privacidade e cookies</a></p>
+      </div>
+      <div class="foot">
+        <h4>Nesta página</h4>
+        <ul>
+          <li><a href="#calc">Simulador</a></li>
+          <li><a href="#setores">Regimes diferenciados</a></li>
+          <li><a href="#cronograma">Cronograma 2026–2033</a></li>
+          <li><a href="#faq">Perguntas frequentes</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h4>Outras ferramentas</h4>
+        <ul>
+          <li><a href="https://rulecalc.io/">Todas as calculadoras gratuitas</a></li>
+          <li><a href="https://rulecalc.io/br-calc/sitemap.xml">Mapa do site</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 Simulador 2027. Ferramenta independente, sem vínculo com o governo federal, o TCU ou o Senado. Alíquotas e datas sujeitas a alteração até a publicação da resolução do Senado.</div>
+  </div>
+  <nav class="rc-legal" data-rc-legal="1" aria-label="Informações do site" style="margin:18px 0 0;padding-top:12px;font-size:13.5px;line-height:1.9"><a href="https://rulecalc.io/en/about.html">Sobre</a> &middot; <a href="https://rulecalc.io/en/terms.html">Termos</a> &middot; <a href="https://rulecalc.io/en/contact.html">Contato</a></nav>
+<p class="rc-shop" style="margin:16px 0 0;font:inherit;line-height:1.6;opacity:.9"><a href="https://7118239603124.gumroad.com/" target="_blank" rel="sponsored noopener" style="color:inherit">Kits e livros de passatempos para imprimir</a><span style="opacity:.7"> · Gumroad</span></p>
+</footer>
+</body>
+</html>

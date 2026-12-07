@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>CBS em 2027: alíquota, créditos e quem realmente paga mais na virada</title>
+<meta name="description" content="Em 1º de janeiro de 2027 o PIS e a Cofins são extintos e a CBS entra em cobrança, com IBS de 0,1%. O que já é lei, o que ainda depende do Senado (prazo de 15/12/2026), como o crédito amplo muda a conta e quais setores têm redução de 30%, 60% ou zero.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#146b45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23146b45'/%3E%3Ctext x='32' y='43' font-size='24' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3EBR%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* guide pages: minimal additions, safe on every subsite */
+.g-hero{padding:34px 0 6px}
+.g-hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.18;letter-spacing:-.02em;margin:.28em 0 .4em}
+.g-hero .lede{font-size:17px;line-height:1.62;max-width:62ch}
+.g-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.g-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.55;display:inline-block}
+.g-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.g-nav a{display:inline-block;font-size:13px;font-weight:650;text-decoration:none;border:1px solid rgba(128,128,128,.4);border-radius:999px;padding:7px 13px;color:inherit}
+.g-nav a[aria-current="page"]{background:rgba(128,128,128,.14);font-weight:800}
+.g-sec{padding:26px 0 8px;border-top:1px solid rgba(128,128,128,.22);margin-top:26px}
+.g-sec h2{font-size:clamp(21px,3vw,27px);line-height:1.25;letter-spacing:-.01em;margin:0 0 .5em}
+.g-sec h3{font-size:17.5px;margin:1.5em 0 .4em}
+.g-sec p,.g-sec li{line-height:1.72;font-size:16px}
+.g-sec p{margin:.7em 0}
+.g-prose{max-width:74ch}
+.g-tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+.g-tbl th,.g-tbl td{border:1px solid rgba(128,128,128,.32);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.5}
+.g-tbl th{background:rgba(128,128,128,.10);font-weight:750}
+.g-tbl td.r,.g-tbl th.r{text-align:right;font-variant-numeric:tabular-nums}
+.g-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.g-note{border-left:4px solid currentColor;background:rgba(128,128,128,.07);border-radius:0 10px 10px 0;padding:12px 16px;margin:16px 0;font-size:15px;line-height:1.65}
+.g-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:14px 0}
+.g-kv>div{border:1px solid rgba(128,128,128,.3);border-radius:12px;padding:12px 14px}
+.g-kv .t{font-size:11.5px;font-weight:750;letter-spacing:.05em;text-transform:uppercase;opacity:.75}
+.g-kv .v{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.g-kv .n{font-size:12.5px;opacity:.8;margin-top:3px;line-height:1.45}
+.g-faq detail,.g-faq details{border-bottom:1px solid rgba(128,128,128,.25);padding:12px 0}
+.g-faq summary{font-weight:700;cursor:pointer;font-size:16px;line-height:1.45}
+.g-faq details p{margin:.55em 0 0;font-size:15.5px;line-height:1.68}
+.g-src{list-style:none;padding:0;margin:12px 0}
+.g-src li{padding:9px 0 9px 0;border-bottom:1px dashed rgba(128,128,128,.3);font-size:14.5px;line-height:1.6}
+.g-src a{word-break:break-word}
+.g-small{font-size:13px;line-height:1.6;opacity:.82}
+.g-cta{display:inline-block;margin:6px 8px 0 0;padding:11px 18px;border-radius:999px;background:currentColor;text-decoration:none;font-weight:750;font-size:15px}
+.g-cta span{color:#fff;mix-blend-mode:normal}
+.g-step{counter-reset:s;list-style:none;padding:0;margin:12px 0}
+.g-step>li{position:relative;padding:0 0 14px 42px;counter-increment:s;font-size:15.5px;line-height:1.65}
+.g-step>li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:rgba(128,128,128,.16);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
+</style>
+</head>
+<body class="theme-br">
+
+<a class="skip" href="./#calc">Ir para o simulador</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">BR</span><span>Simulador 2027<small>Reforma tributária · CBS &amp; IBS</small></span></a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="./#calc" aria-current="page">Simulador</a>
+      <a href="./#setores" class="opt">Setores</a>
+      <a href="./#cronograma" class="opt">Cronograma</a>
+      <a href="./#faq">Dúvidas</a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+<div class="wrap">
+<section class="g-hero">
+  <span class="g-eyebrow"><span class="dot"></span>Brasil · Conferido em 7 de dezembro de 2026</span>
+  <h1>CBS em 2027: alíquota, créditos e quem realmente paga mais na virada</h1>
+  <p class="lede">A partir de 1º de janeiro de 2027 o PIS e a Cofins deixam de existir e a Contribuição sobre Bens e Serviços ocupa o lugar deles, com crédito amplo sobre as compras. Mas a alíquota de 2027 ainda não está fechada: o TCU calculou 11,3% e o Senado tem até 15 de dezembro para fixar o número por resolução. Esta página separa o que já é lei do que ainda é premissa — e mostra a conta que importa para a sua empresa.</p>
+  <nav class="g-nav" aria-label="Páginas do guia">
+    <a href="./">Simulador</a>
+    <a href="./cbs-2027-guia.html" aria-current="page">Guia da CBS</a>
+    <a href="./cbs-2027-exemplos.html">Exemplos calculados</a>
+    <a href="./cbs-2027-duvidas.html">Dúvidas</a>
+  </nav>
+</section>
+
+<section class="g-sec g-prose" id="virada">
+  <h2>O que muda exatamente em 1º de janeiro de 2027</h2>
+  <p>A Lei Complementar 214/2025 desenhou uma transição de sete anos. O ano de 2026 foi o ano de teste: CBS a 0,9% e IBS a 0,1%, ambos compensáveis com os tributos que seriam devidos, e com dispensa de recolhimento para quem cumpre as obrigações acessórias. Em 2027 a fase de teste acaba e a substituição começa de verdade.</p>
+  <ul>
+    <li><b>PIS e Cofins são extintos</b> em 1º de janeiro de 2027 (LC 214, art. 542), com a revogação dos dispositivos que regem as duas contribuições.</li>
+    <li><b>A CBS passa a ser cobrada</b> pela União sobre a receita de bens e serviços, com crédito sobre as aquisições.</li>
+    <li><b>O IBS entra em 0,1%</b> — 0,05% estadual e 0,05% municipal (art. 344) — em caráter de teste, sem força arrecadatória real.</li>
+    <li><b>O IPI vai a zero</b>, exceto para os produtos com industrialização incentivada na Zona Franca de Manaus (ADCT, art. 126).</li>
+    <li><b>ISS e ICMS continuam</b>, com alíquotas reduzidas ano a ano até 2032, quando o IBS assume integralmente.</li>
+  </ul>
+  <p>Para uma empresa do regime regular, o efeito prático é trocar dois tributos cumulativos ou não cumulativos por um tributo de base larga, com crédito sobre praticamente tudo o que entra — insumos, energia, aluguel, serviços tomados, bens de capital. É essa mudança de base, e não apenas a alíquota, que faz a conta virar para cima ou para baixo.</p>
+</section>
+
+<section class="g-sec g-prose" id="aliquota">
+  <h2>A alíquota de 2027 ainda não está fechada — e essa é a informação mais importante da semana</h2>
+  <p>Em 28 de outubro de 2026 o Plenário do TCU aprovou, por unanimidade, o cálculo da alíquota de referência da CBS para 2027 (Acórdão 2.933/2026, processo TC 006.529/2026-7): <b>11,3468%</b>, arredondados para <b>11,3%</b>, conforme o art. 349, § 14, da LC 214. O mesmo acórdão fixou o redutor das compras da administração pública direta, autarquias e fundações em 44,2% (44,16% no cálculo).</p>
+  <p>O número, porém, não é a alíquota cobrada. Quem fixa a alíquota de referência é o <b>Senado Federal, por resolução</b>, com prazo prorrogado para <b>15 de dezembro de 2026</b> (LC 214, arts. 349, § 1º, II, e 353, § 2º). Em 4 de dezembro a Comissão de Assuntos Econômicos incluiu o Aviso 1/2026 na pauta da reunião de 8 de dezembro, e até aquele momento não havia resolução publicada. Se a fixação passar de 22 de dezembro, o art. 349, § 2º, manda aplicar provisoriamente o valor calculado pelo TCU até que a resolução produza efeitos.</p>
+  <p>Depois disso há um segundo passo: a alíquota efetivamente cobrada é fixada pela União por lei específica (art. 14, I), e só na ausência dessa lei vale a alíquota de referência (art. 14, § 3º). Em 2027 e 2028 a alíquota cobrada é a fixada <b>menos 0,1 ponto percentual</b> (art. 347). Ou seja: mantida a referência de 11,3% e sem lei federal com outro número, a CBS de 2027 fica em <b>11,2%</b>.</p>
+  <div class="g-note"><b>Como usar isso na prática.</b> O simulador desta página trabalha com 11,2% + 0,1% de IBS por padrão, porque é o cenário mais próximo do que a lei produz se ninguém mexer no cálculo. Se o Senado fixar outro percentual, troque o campo de alíquota — a conta inteira se refaz. Não trate 11,2% como certeza publicada.</div>
+  <p>Circulam outros números no debate público: uma projeção anterior de 9,21% atribuída a estimativas do Comitê Gestor, 8,5% citados pelo ministro da Fazenda como alíquota efetiva média já descontados os setores reduzidos, e 12,5% propostos como média entre piso e teto em audiência pública. Nenhum deles é decisão. A resolução do Senado pode ficar em qualquer ponto da faixa.</p>
+</section>
+
+<section class="g-sec g-prose" id="credito">
+  <h2>O crédito é o que decide: por que a alíquota de 11,2% não é 11,2% de carga</h2>
+  <p>PIS e Cofins no regime não cumulativo somam 9,25% sobre a receita, com crédito sobre um conjunto restrito de insumos. A CBS entra com alíquota nominal maior, mas o crédito alcança as aquisições de forma ampla, inclusive energia elétrica, aluguel, serviços contratados e bens de capital. A carga líquida depende, portanto, de uma razão simples: quanto da sua receita é compra com direito a crédito.</p>
+  <div class="g-kv">
+    <div><div class="t">Alíquota nominal 2027</div><div class="v">11,2%</div><div class="n">CBS, na hipótese de referência de 11,3% menos 0,1 ponto (art. 347)</div></div>
+    <div><div class="t">Crédito nas compras</div><div class="v">11,2%</div><div class="n">Alíquota cheia do fornecedor, mesmo quando o comprador tem alíquota reduzida na saída</div></div>
+    <div><div class="t">Ponto de equilíbrio</div><div class="v">~51%</div><div class="n">Fração da receita em compras tributadas que iguala a carga de 2026 à de 2027 no comércio</div></div>
+  </div>
+  <p>O último número é o mais útil para uma primeira leitura. No comércio, com a alíquota de 11,2%, quem compra com direito a crédito o equivalente a <b>51% da própria receita</b> paga em 2027 exatamente o que pagava em PIS/Cofins em 2026. Acima disso, a reforma reduz a carga; abaixo, aumenta. Na indústria, onde a compra de insumos costuma passar de 50% da receita, o efeito tende a ser neutro ou favorável. No serviço intensivo em folha, onde quase não há compra tributada, a carga sobe — e sobe bastante.</p>
+  <p>Há um detalhe de modelagem que vale explicar, porque muda o resultado de quem tem redução setorial: <b>o crédito é calculado pela alíquota cheia que o fornecedor cobra</b>, não pela alíquota reduzida do comprador. Uma clínica que paga 4,48% na saída (11,2% reduzido em 60%) credita 11,2% sobre as compras de materiais. Isso produz um crédito maior que o débito em muitos casos, e a diferença vira saldo credor a compensar em períodos seguintes. O simulador mostra esse saldo separadamente, na linha de crédito acumulado.</p>
+</section>
+
+<section class="g-sec g-prose" id="reducoes">
+  <h2>As três faixas de redução que existem na lei</h2>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Redução</th><th>Quem</th><th>Base legal</th></tr></thead>
+    <tbody>
+      <tr><td>Alíquota zero</td><td>Cesta Básica Nacional de Alimentos, na lista do Anexo I com NCM</td><td>LC 214, art. 125</td></tr>
+      <tr><td>30%</td><td>Dezoito profissões regulamentadas: advogados, contabilistas, engenheiros e agrônomos, arquitetos, médicos veterinários, economistas, administradores, químicos, estatísticos e outras — desde que a sociedade cumpra os requisitos do art. 127, § 1º, II</td><td>LC 214, art. 127</td></tr>
+      <tr><td>60%</td><td>Educação, saúde, dispositivos médicos, medicamentos, alimentos, produtos de higiene de baixa renda, agropecuários in natura, produções culturais, atividades desportivas e outros treze itens</td><td>LC 214, art. 128</td></tr>
+    </tbody>
+  </table></div>
+  <p>A redução de 30% não é automática por ter um sócio advogado. A lei exige que os sócios tenham habilitação diretamente relacionada ao objeto da sociedade, que a sociedade não tenha sócio pessoa jurídica, que não seja sócia de outra pessoa jurídica, que não exerça atividade diversa das habilitações dos sócios e que os serviços-fim sejam prestados diretamente pelos sócios. É o filtro que mais gera erro de enquadramento, e o motivo pelo qual escritórios que também fazem consultoria precisam separar as linhas de receita.</p>
+  <p>As reduções de 30% e 60% valem para as <b>duas</b> alíquotas, CBS e IBS. Em 2027, com IBS de 0,1%, o efeito visível é só sobre a CBS; o IBS reduzido importa a partir de 2029, quando as alíquotas estaduais e municipais começam a subir de verdade.</p>
+</section>
+
+<section class="g-sec g-prose" id="quem-paga">
+  <h2>Quem paga mais, quem paga menos</h2>
+  <p>Em vez de repetir a frase de que "a reforma não aumenta a carga", vale olhar os perfis. A LC 214 foi desenhada para manter a carga global, não a carga de cada empresa. O que se move entre contribuintes é justamente o crédito.</p>
+  <h3>Paga mais</h3>
+  <ul>
+    <li>Serviço intensivo em mão de obra, com pouca compra tributada: a base antiga era a receita, e a nova também, mas a alíquota é maior e não há compra suficiente para gerar crédito.</li>
+    <li>Empresa do Lucro Presumido que hoje recolhe 3,65% no regime cumulativo: passa a ter crédito, mas a alíquota é três vezes maior. O ponto de equilíbrio sobe para cerca de 68% da receita em compras tributadas, patamar raro em serviços.</li>
+    <li>Quem vende para pessoa física e não consegue repassar preço, porque o mercado compara com o concorrente que também subiu.</li>
+  </ul>
+  <h3>Paga menos</h3>
+  <ul>
+    <li>Indústria e comércio com compras acima do ponto de equilíbrio.</li>
+    <li>Setores com redução de 60% que compram a alíquota cheia.</li>
+    <li>Exportadores, que mantêm a desoneração na saída e continuam acumulando crédito — agora com base bem mais larga.</li>
+  </ul>
+</section>
+
+<section class="g-sec g-prose" id="antes-do-ano">
+  <h2>O que precisa estar resolvido antes da virada</h2>
+  <ol class="g-step">
+    <li><b>Preço.</b> A CBS é tributo "por fora" na nota, mas embutido no preço final. Quem tem contrato com preço fechado para 2027 precisa checar se a cláusula prevê repasse tributário.</li>
+    <li><b>Cadastro e ERP.</b> A nota de 2027 precisa destacar CBS e IBS em campos próprios. Sem isso, o crédito do seu cliente não aparece e ele vai cobrar você.</li>
+    <li><b>Regime.</b> Simples Nacional, Lucro Presumido e Lucro Real têm tratamentos distintos na transição, e a escolha para 2027 tem prazos que caem em dezembro de 2026. Confirme a sua com o contador antes do fim do ano.</li>
+    <li><b>Crédito de estoque.</b> Compras feitas em 2026 e vendidas em 2027 geram discussão sobre crédito. O documento fiscal de origem é a prova.</li>
+    <li><b>Contratos de serviço com redução.</b> Se a sua empresa tem receita mista — parte com redução de 30% ou 60%, parte padrão — a segregação precisa existir na emissão, não na apuração.</li>
+  </ol>
+  <p>Para medir o seu caso, use o <a href="./">simulador</a>: ele pede receita, compras, setor e regime, e devolve a carga de 2026, a de 2027, a diferença em reais e a fração de compras que tornaria as duas iguais. Os <a href="./cbs-2027-exemplos.html">três exemplos calculados</a> mostram a conta linha por linha, e as <a href="./cbs-2027-duvidas.html">dúvidas frequentes</a> cobrem os pontos que mais aparecem em perguntas de contadores.</p>
+</section>
+
+<section class="g-sec g-prose" id="fontes">
+  <h2>Fontes</h2>
+  <ul class="g-src">
+    <li><a href="https://portaldalegislacao.presidencia.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm" rel="noopener">Lei Complementar nº 214, de 16 de janeiro de 2025 (texto compilado) — Presidência da República</a>: art. 14 (alíquotas), 125 (cesta básica), 127 (30%), 128 (60%), 344 (IBS 2027), 347 (redução de 0,1 ponto), 349 e 353 (prazos do Senado), 542 (extinção de PIS e Cofins).</li>
+    <li><a href="https://sites.tcu.gov.br/reforma-tributaria/visao-cbs-2027.html" rel="noopener">TCU — Cálculo da alíquota de referência da CBS para 2027</a>: 11,3468% arredondada para 11,3%, redutor de compras públicas de 44,16%.</li>
+    <li><a href="https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae" rel="noopener">Agência Senado, 4 de dezembro de 2026</a>: Aviso 1/2026 na pauta da CAE de 8 de dezembro e prazo de 15 de dezembro para a resolução.</li>
+    <li><a href="https://www.sijur.com.br/dou/2026/11/06/acordao-2933-2026-plenario.html" rel="noopener">Acórdão 2.933/2026 — TCU, Plenário (DOU de 6 de novembro de 2026)</a>: texto da deliberação, processo TC 006.529/2026-7, sessão de 28/10/2026.</li>
+    <li><a href="https://www.fazenda.mg.gov.br/export/sites/fazenda/empresas/legislacao_tributaria/leis/2025/lc214_2025.pdf" rel="noopener">Secretaria de Fazenda de Minas Gerais — LC 214/2025 atualizada até a LC 227/2026 (PDF)</a>: redação vigente dos artigos de redução.</li>
+  </ul>
+  <p class="g-small">Página de referência, não parecer tributário. As alíquotas de 2027 dependem de resolução do Senado e de lei federal; confira o número em vigor antes de fechar preço ou contrato. Situação conferida em 7 de dezembro de 2026.</p>
+</section>
+</div>
+</main>
+
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot">
+        <div class="foot-brand"><span class="brand-mark">BR</span> Simulador 2027</div>
+        <p>Uma calculadora gratuita para entender a transição da CBS e do IBS. Todos os números ficam no seu navegador; nada é enviado ou armazenado.</p>
+        <p><a href="privacy.html">Privacidade e cookies</a></p>
+      </div>
+      <div class="foot">
+        <h4>Nesta página</h4>
+        <ul>
+          <li><a href="#calc">Simulador</a></li>
+          <li><a href="#setores">Regimes diferenciados</a></li>
+          <li><a href="#cronograma">Cronograma 2026–2033</a></li>
+          <li><a href="#faq">Perguntas frequentes</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h4>Outras ferramentas</h4>
+        <ul>
+          <li><a href="https://rulecalc.io/">Todas as calculadoras gratuitas</a></li>
+          <li><a href="https://rulecalc.io/br-calc/sitemap.xml">Mapa do site</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 Simulador 2027. Ferramenta independente, sem vínculo com o governo federal, o TCU ou o Senado. Alíquotas e datas sujeitas a alteração até a publicação da resolução do Senado.</div>
+  </div>
+  <nav class="rc-legal" data-rc-legal="1" aria-label="Informações do site" style="margin:18px 0 0;padding-top:12px;font-size:13.5px;line-height:1.9"><a href="https://rulecalc.io/en/about.html">Sobre</a> &middot; <a href="https://rulecalc.io/en/terms.html">Termos</a> &middot; <a href="https://rulecalc.io/en/contact.html">Contato</a></nav>
+<p class="rc-shop" style="margin:16px 0 0;font:inherit;line-height:1.6;opacity:.9"><a href="https://7118239603124.gumroad.com/" target="_blank" rel="sponsored noopener" style="color:inherit">Kits e livros de passatempos para imprimir</a><span style="opacity:.7"> · Gumroad</span></p>
+</footer>
+</body>
+</html>
