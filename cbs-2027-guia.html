@@ -54,6 +54,23 @@
 .g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
 </style>
 <script async src="https://rulecalc.io/ga4.js"></script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"A alíquota da CBS em 2027 já está definida?","acceptedAnswer":{"@type":"Answer","text":"Não. O TCU calculou a alíquota de referência em 11,3468% e arredondou para 11,3% no Acórdão 2.933/2026, de 28 de outubro de 2026. Quem fixa o número é o Senado Federal, por resolução, com prazo até 15 de dezembro de 2026. Se a fixação passar de 22 de dezembro, o art. 349, § 2º, da LC 214 manda aplicar provisoriamente o valor do TCU até que a resolução produza efeitos. Em 2027 e 2028 a alíquota cobrada é a fixada menos 0,1 ponto percentual, o que resulta em 11,2% na hipótese de a referência de 11,3% ser mantida e de não haver lei federal com outro número."}},
+    {"@type":"Question","name":"A CBS substitui o ISS e o ICMS também?","acceptedAnswer":{"@type":"Answer","text":"Não. A CBS substitui apenas o PIS e a Cofins, tributos federais. O IBS é que substitui o ICMS estadual e o ISS municipal, e essa substituição é gradual: em 2027 o IBS é cobrado a 0,05% estadual e 0,05% municipal, enquanto ICMS e ISS continuam com alíquotas reduzidas ano a ano até 2032, quando o IBS assume integralmente. Em 2027, portanto, a empresa convive com três tributos sobre o consumo: CBS, IBS e o ICMS ou ISS ainda em vigor."}},
+    {"@type":"Question","name":"A CBS é cumulativa como o PIS/Cofins do Lucro Presumido?","acceptedAnswer":{"@type":"Answer","text":"Não. A CBS é não cumulativa e o crédito alcança um conjunto de aquisições bem mais amplo que o do PIS/Cofins não cumulativo — inclusive energia, aluguel, serviços tomados e bens de capital. É justamente essa ampliação que faz uma empresa do Lucro Presumido, que hoje recolhe 3,65% sem direito a crédito, sentir a mudança de forma mais forte: ela passa a ter crédito, mas com alíquota nominal cerca de três vezes maior. No simulador, o mesmo comércio com 40% de compras sai de R$ 36.500,00 (cumulativo) para R$ 67.800,00 em 2027."}},
+    {"@type":"Question","name":"Quem tem redução de 30% ou 60% credita pela alíquota cheia?","acceptedAnswer":{"@type":"Answer","text":"Sim. O crédito é calculado pela alíquota que o fornecedor cobrou na operação anterior, não pela alíquota reduzida do comprador. Uma clínica com redução de 60% paga 4,48% de CBS na saída e credita 11,2% sobre as compras de materiais. Isso pode gerar saldo credor, que fica disponível para compensar em períodos seguintes. É o efeito que explica por que alguns setores com redução terminam a reforma pagando muito menos do que pagavam de PIS/Cofins."}},
+    {"@type":"Question","name":"O que é preciso para ter direito à redução de 30% das profissões regulamentadas?","acceptedAnswer":{"@type":"Answer","text":"O art. 127 da LC 214 lista dezoito profissões — advogados, contabilistas, engenheiros e agrônomos, arquitetos e urbanistas, administradores, médicos veterinários, economistas, químicos, estatísticos, entre outras — e exige que a sociedade cumpra, cumulativamente: sócios com habilitação diretamente relacionada ao objeto social e submetidos a conselho profissional; nenhum sócio pessoa jurídica; a sociedade não pode ser sócia de outra pessoa jurídica; não pode exercer atividade diversa das habilitações dos sócios; e os serviços relacionados à atividade-fim devem ser prestados diretamente pelos sócios, admitidos auxiliares. Ter um sócio advogado não basta."}},
+    {"@type":"Question","name":"A CBS entra no preço ou é destacada por fora?","acceptedAnswer":{"@type":"Answer","text":"Como o PIS e a Cofins, a CBS integra a base e é destacada no documento fiscal, mas o valor econômico sai do preço — quem vende por R$ 100,00 recebe R$ 100,00 e recolhe o tributo embutido. A diferença prática é que a alíquota nominal de 11,2% é muito maior que os 9,25% do regime não cumulativo, então o repasse de preço, quando existe, tende a aparecer na primeira renovação de contrato. Contratos de 2027 com preço fechado e sem cláusula de repasse tributário são o risco mais concreto da virada."}},
+    {"@type":"Question","name":"Comprei em 2026 e vou vender em 2027. Como fica o crédito?","acceptedAnswer":{"@type":"Answer","text":"Esse é um dos pontos de maior discussão prática da transição. A regra geral é que o crédito segue o tributo efetivamente cobrado na aquisição, e a compra de 2026 teve PIS/Cofins, não CBS. O documento fiscal de origem, com a data e o destaque correto, é a prova que a fiscalização vai pedir. Não presuma que o estoque comprado em 2026 gera crédito de CBS em 2027 sem conferir o tratamento do seu regime com o contador."}},
+    {"@type":"Question","name":"O Simples Nacional entra na CBS em 2027?","acceptedAnswer":{"@type":"Answer","text":"O Simples Nacional tem regime próprio e permanece, com a possibilidade de o contribuinte optar por recolher IBS e CBS fora do Simples (regime regular) — decisão que depende do volume de compras com crédito e do perfil de cliente. É uma escolha com prazo em dezembro de 2026 para o ano seguinte, e a comparação correta exige simular os dois cenários: no Simples, a alíquota efetiva do documento único; no regime regular, CBS e IBS com crédito amplo. O simulador desta página trata apenas o regime regular."}},
+    {"@type":"Question","name":"Minha empresa presta serviços e vende produtos. Dá para separar as alíquotas?","acceptedAnswer":{"@type":"Answer","text":"Sim, e é obrigatório separar. A redução de 30% ou 60% está vinculada à operação e ao item, não à empresa: uma clínica que vende medicamentos tem redução de 60% tanto no serviço quanto no medicamento, mas um escritório que vende livros próprios tem a receita de serviço com redução de 30% e a de venda de mercadoria no regime padrão. A segregação precisa existir na emissão do documento fiscal; recompor depois, na apuração, é o caminho mais curto para uma autuação."}}
+  ]
+}
+</script>
 </head>
 <body class="theme-br">
 
@@ -81,8 +98,6 @@
   <nav class="g-nav" aria-label="Páginas do guia">
     <a href="./">Simulador</a>
     <a href="./cbs-2027-guia.html" aria-current="page">Guia da CBS</a>
-    <a href="./cbs-2027-exemplos.html">Exemplos calculados</a>
-    <a href="./cbs-2027-duvidas.html">Dúvidas</a>
   </nav>
 </section>
 
@@ -160,7 +175,133 @@
     <li><b>Crédito de estoque.</b> Compras feitas em 2026 e vendidas em 2027 geram discussão sobre crédito. O documento fiscal de origem é a prova.</li>
     <li><b>Contratos de serviço com redução.</b> Se a sua empresa tem receita mista — parte com redução de 30% ou 60%, parte padrão — a segregação precisa existir na emissão, não na apuração.</li>
   </ol>
-  <p>Para medir o seu caso, use o <a href="./">simulador</a>: ele pede receita, compras, setor e regime, e devolve a carga de 2026, a de 2027, a diferença em reais e a fração de compras que tornaria as duas iguais. Os <a href="./cbs-2027-exemplos.html">três exemplos calculados</a> mostram a conta linha por linha, e as <a href="./cbs-2027-duvidas.html">dúvidas frequentes</a> cobrem os pontos que mais aparecem em perguntas de contadores.</p>
+  <p>Para medir o seu caso, use o <a href="./">simulador</a>: ele pede receita, compras, setor e regime, e devolve a carga de 2026, a de 2027, a diferença em reais e a fração de compras que tornaria as duas iguais. Osmostram a conta linha por linha, e ascobrem os pontos que mais aparecem em perguntas de contadores.</p>
+</section>
+
+
+<!-- Stage2 merge: br-calc/cbs-2027-exemplos.html -->
+<div id="examples">
+<section class="g-sec g-prose">
+  <h2>Caso 1 — Comércio: receita de R$ 1 milhão, compras de R$ 400 mil</h2>
+  <p>Uma loja no regime não cumulativo, com 40% da receita em mercadorias compradas com direito a crédito. É o caso mais comum e o que mostra por que o ponto de equilíbrio fica perto da metade da receita.</p>
+  <h3>2026 — PIS e Cofins não cumulativos a 9,25%</h3>
+  <ol class="g-step">
+    <li>Débito sobre a receita: R$ 1.000.000,00 × 9,25% = <b>R$ 92.500,00</b>.</li>
+    <li>Crédito sobre as compras: R$ 400.000,00 × 9,25% = <b>R$ 37.000,00</b>.</li>
+    <li>Líquido a recolher: R$ 92.500,00 − R$ 37.000,00 = <b>R$ 55.500,00</b>, ou 5,55% da receita.</li>
+  </ol>
+  <h3>2027 — CBS a 11,2% e IBS a 0,1%</h3>
+  <ol class="g-step">
+    <li>CBS sobre a receita: R$ 1.000.000,00 × 11,2% = <b>R$ 112.000,00</b>.</li>
+    <li>Crédito de CBS nas compras: R$ 400.000,00 × 11,2% = <b>R$ 44.800,00</b>.</li>
+    <li>CBS líquida: <b>R$ 67.200,00</b>.</li>
+    <li>IBS sobre a receita: R$ 1.000.000,00 × 0,1% = <b>R$ 1.000,00</b>; crédito de R$ 400,00; líquido <b>R$ 600,00</b>.</li>
+    <li>Total 2027: R$ 67.200,00 + R$ 600,00 = <b>R$ 67.800,00</b>, ou 6,78% da receita.</li>
+  </ol>
+  <p>A diferença é de <b>R$ 12.300,00 a mais por ano</b> (+22,2%), ou R$ 1.025,00 por mês. O ponto de equilíbrio — a fração de compras que tornaria 2026 e 2027 iguais — é de <b>50,9% da receita</b>. Com 40% de compras, a loja fica do lado errado da linha por 11 pontos percentuais. Com 55% de compras, a mesma empresa já sairia pagando menos em 2027.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Caso 2 — Serviço regulamentado: receita de R$ 1,2 milhão, compras de R$ 300 mil</h2>
+  <p>Uma sociedade de advogados ou de contadores, com os sócios habilitados e sem sócio pessoa jurídica, o que garante a redução de 30% do art. 127. A folha é o maior custo e não gera crédito.</p>
+  <h3>2026 — PIS e Cofins não cumulativos</h3>
+  <ol class="g-step">
+    <li>Débito: R$ 1.200.000,00 × 9,25% = <b>R$ 111.000,00</b>.</li>
+    <li>Crédito: R$ 300.000,00 × 9,25% = <b>R$ 27.750,00</b>.</li>
+    <li>Líquido: <b>R$ 83.250,00</b>, ou 6,94% da receita.</li>
+  </ol>
+  <h3>2027 — alíquota reduzida em 30%</h3>
+  <ol class="g-step">
+    <li>CBS reduzida: 11,2% × 70% = <b>7,84%</b>. Débito de R$ 1.200.000,00 × 7,84% = <b>R$ 94.080,00</b>.</li>
+    <li>Crédito de CBS: R$ 300.000,00 × 11,2% = <b>R$ 33.600,00</b> — a alíquota cheia, porque o crédito segue o tributo cobrado pelo fornecedor.</li>
+    <li>CBS líquida: <b>R$ 60.480,00</b>.</li>
+    <li>IBS reduzido: 0,1% × 70% = 0,07%. Débito de R$ 840,00, crédito de R$ 300,00, líquido <b>R$ 540,00</b>.</li>
+    <li>Total 2027: <b>R$ 61.020,00</b>, ou 5,08% da receita.</li>
+  </ol>
+  <p>Aqui a reforma <b>reduz</b> a carga em R$ 22.230,00 por ano (−26,7%). O motivo não é a alíquota: é a combinação de uma saída a 7,84% com um crédito de 11,2%. Quanto mais o escritório compra material, software e serviços de terceiros, maior fica essa vantagem.</p>
+  <div class="g-note"><b>O mesmo escritório sem a redução.</b> Se a sociedade não cumprir os requisitos do art. 127, § 1º, II — por exemplo, por ter sócio pessoa jurídica ou por prestar atividade fora das habilitações dos sócios — a saída volta a 11,2%. A conta fica: CBS de R$ 134.400,00 menos R$ 33.600,00 de crédito = R$ 100.800,00, mais IBS de R$ 1.200,00 menos R$ 300,00 = R$ 900,00. Total <b>R$ 101.700,00</b>, ou <b>R$ 18.450,00 a mais</b> que em 2026 (+22,2%). Entre um caso e outro há R$ 40.680,00 por ano decididos pelo enquadramento, não pela alíquota.</div>
+</section>
+<section class="g-sec g-prose">
+  <h2>Caso 3 — Clínica com redução de 60%: receita de R$ 600 mil, compras de R$ 180 mil</h2>
+  <p>Serviços de saúde listados no Anexo III da LC 214 têm redução de 60% nas duas alíquotas. É o caso em que o crédito pode superar o débito.</p>
+  <h3>2026</h3>
+  <ol class="g-step">
+    <li>Débito: R$ 600.000,00 × 9,25% = <b>R$ 55.500,00</b>.</li>
+    <li>Crédito: R$ 180.000,00 × 9,25% = <b>R$ 16.650,00</b>.</li>
+    <li>Líquido: <b>R$ 38.850,00</b>, ou 6,48% da receita.</li>
+  </ol>
+  <h3>2027 — saída a 40% da alíquota</h3>
+  <ol class="g-step">
+    <li>CBS reduzida: 11,2% × 40% = <b>4,48%</b>. Débito de <b>R$ 26.880,00</b>.</li>
+    <li>Crédito de CBS: R$ 180.000,00 × 11,2% = <b>R$ 20.160,00</b>.</li>
+    <li>CBS líquida: <b>R$ 6.720,00</b>. IBS reduzido a 0,04%: débito de R$ 240,00, crédito de R$ 180,00, líquido R$ 60,00.</li>
+    <li>Total 2027: <b>R$ 6.780,00</b>, ou 1,13% da receita — R$ 32.070,00 menos que em 2026 (−82,5%).</li>
+  </ol>
+  <p>O resultado parece bom demais, e é bom de fato, mas com uma ressalva importante: a clínica continua pagando 9,25% de PIS/Cofins sobre as compras de 2026 que viraram insumo de 2027, e essa troca de regime de crédito é justamente onde aparecem as autuações. Guarde a nota de cada compra.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Os quatro casos numa tabela</h2>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Perfil</th><th class="r">Receita</th><th class="r">Compras</th><th class="r">2026</th><th class="r">2027</th><th class="r">Diferença</th><th class="r">Equilíbrio</th></tr></thead>
+    <tbody>
+      <tr><td>Comércio, não cumulativo</td><td class="r">1.000.000</td><td class="r">400.000</td><td class="r">55.500</td><td class="r">67.800</td><td class="r">+12.300 (+22,2%)</td><td class="r">50,9%</td></tr>
+      <tr><td>Serviço regulamentado, redução 30%</td><td class="r">1.200.000</td><td class="r">300.000</td><td class="r">83.250</td><td class="r">61.020</td><td class="r">−22.230 (−26,7%)</td><td class="r">8,6%</td></tr>
+      <tr><td>Mesmo serviço, sem redução</td><td class="r">1.200.000</td><td class="r">300.000</td><td class="r">83.250</td><td class="r">101.700</td><td class="r">+18.450 (+22,2%)</td><td class="r">38,6%</td></tr>
+      <tr><td>Clínica, redução 60%</td><td class="r">600.000</td><td class="r">180.000</td><td class="r">38.850</td><td class="r">6.780</td><td class="r">−32.070 (−82,5%)</td><td class="r">0%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="g-small">Valores em reais, por ano. "Equilíbrio" é a fração da receita em compras com crédito que igualaria a carga dos dois anos, calculada pelo simulador com as mesmas premissas. Nos casos com redução de 60%, o equilíbrio é zero porque mesmo sem compra alguma a carga de 2027 já é menor.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>O que esses números ensinam</h2>
+  <p>Primeiro: a alíquota nominal não decide nada sozinha. O comércio com 40% de compras paga mais; a clínica com 30% de compras e redução de 60% paga muito menos; o escritório sem enquadramento paga mais do que o escritório enquadrado, com a mesma receita e as mesmas compras.</p>
+  <p>Segundo: o ponto de equilíbrio é a ferramenta de conversa com o cliente. Dizer "sua alíquota vai de 9,25% para 11,2%" está correto e é inútil. Dizer "sua carga só não sobe se 51% da sua receita for compra com crédito, e hoje é 40%" transforma a reforma em decisão de compra, de preço e de enquadramento.</p>
+  <p>Terceiro: a premissa de alíquota precisa ser testada. Rode o <a href="./">simulador</a> com 11,2% hoje e com 9,21% e 12,5% para ver a faixa. O que muda é o tamanho da diferença; o sinal, na maioria dos casos, vem do crédito.</p>
+</section>
+</div>
+
+<!-- Stage2 merge: br-calc/cbs-2027-duvidas.html -->
+<section class="g-sec g-prose g-faq" id="faq">
+  <h2>Perguntas frequentes</h2>
+
+  <details open><summary>A alíquota da CBS em 2027 já está definida?</summary>
+    <p>Não. O TCU calculou a alíquota de referência em 11,3468% e arredondou para 11,3% no Acórdão 2.933/2026, de 28 de outubro de 2026. Quem fixa o número é o Senado Federal, por resolução, com prazo até 15 de dezembro de 2026. Se a fixação passar de 22 de dezembro, o art. 349, § 2º, da LC 214 manda aplicar provisoriamente o valor do TCU até que a resolução produza efeitos. Em 2027 e 2028 a alíquota cobrada é a fixada menos 0,1 ponto percentual, o que resulta em 11,2% na hipótese de a referência de 11,3% ser mantida e de não haver lei federal com outro número.</p>
+  </details>
+
+  <details><summary>A CBS substitui o ISS e o ICMS também?</summary>
+    <p>Não. A CBS substitui apenas o PIS e a Cofins, tributos federais. O IBS é que substitui o ICMS estadual e o ISS municipal, e essa substituição é gradual: em 2027 o IBS é cobrado a 0,05% estadual e 0,05% municipal, enquanto ICMS e ISS continuam com alíquotas reduzidas ano a ano até 2032, quando o IBS assume integralmente. Em 2027, portanto, a empresa convive com três tributos sobre o consumo: CBS, IBS e o ICMS ou ISS ainda em vigor.</p>
+  </details>
+
+  <details><summary>A CBS é cumulativa como o PIS/Cofins do Lucro Presumido?</summary>
+    <p>Não. A CBS é não cumulativa e o crédito alcança um conjunto de aquisições bem mais amplo que o do PIS/Cofins não cumulativo — inclusive energia, aluguel, serviços tomados e bens de capital. É justamente essa ampliação que faz uma empresa do Lucro Presumido, que hoje recolhe 3,65% sem direito a crédito, sentir a mudança de forma mais forte: ela passa a ter crédito, mas com alíquota nominal cerca de três vezes maior. No simulador, o mesmo comércio com 40% de compras sai de R$ 36.500,00 (cumulativo) para R$ 67.800,00 em 2027.</p>
+  </details>
+
+  <details><summary>Quem tem redução de 30% ou 60% credita pela alíquota cheia?</summary>
+    <p>Sim. O crédito é calculado pela alíquota que o fornecedor cobrou na operação anterior, não pela alíquota reduzida do comprador. Uma clínica com redução de 60% paga 4,48% de CBS na saída e credita 11,2% sobre as compras de materiais. Isso pode gerar saldo credor, que fica disponível para compensar em períodos seguintes. É o efeito que explica por que alguns setores com redução terminam a reforma pagando muito menos do que pagavam de PIS/Cofins.</p>
+  </details>
+
+  <details><summary>O que é preciso para ter direito à redução de 30% das profissões regulamentadas?</summary>
+    <p>O art. 127 da LC 214 lista dezoito profissões — advogados, contabilistas, engenheiros e agrônomos, arquitetos e urbanistas, administradores, médicos veterinários, economistas, químicos, estatísticos, entre outras — e exige que a sociedade cumpra, cumulativamente: sócios com habilitação diretamente relacionada ao objeto social e submetidos a conselho profissional; nenhum sócio pessoa jurídica; a sociedade não pode ser sócia de outra pessoa jurídica; não pode exercer atividade diversa das habilitações dos sócios; e os serviços relacionados à atividade-fim devem ser prestados diretamente pelos sócios, admitidos auxiliares. Ter um sócio advogado não basta.</p>
+  </details>
+
+  <details><summary>A CBS entra no preço ou é destacada por fora?</summary>
+    <p>Como o PIS e a Cofins, a CBS integra a base e é destacada no documento fiscal, mas o valor econômico sai do preço — quem vende por R$ 100,00 recebe R$ 100,00 e recolhe o tributo embutido. A diferença prática é que a alíquota nominal de 11,2% é muito maior que os 9,25% do regime não cumulativo, então o repasse de preço, quando existe, tende a aparecer na primeira renovação de contrato. Contratos de 2027 com preço fechado e sem cláusula de repasse tributário são o risco mais concreto da virada.</p>
+  </details>
+
+  <details><summary>Comprei em 2026 e vou vender em 2027. Como fica o crédito?</summary>
+    <p>Esse é um dos pontos de maior discussão prática da transição. A regra geral é que o crédito segue o tributo efetivamente cobrado na aquisição, e a compra de 2026 teve PIS/Cofins, não CBS. O documento fiscal de origem, com a data e o destaque correto, é a prova que a fiscalização vai pedir. Não presuma que o estoque comprado em 2026 gera crédito de CBS em 2027 sem conferir o tratamento do seu regime com o contador.</p>
+  </details>
+
+  <details><summary>O Simples Nacional entra na CBS em 2027?</summary>
+    <p>O Simples Nacional tem regime próprio e permanece, com a possibilidade de o contribuinte optar por recolher IBS e CBS fora do Simples ("regime regular") — decisão que depende do volume de compras com crédito e do perfil de cliente. É uma escolha com prazo em dezembro de 2026 para o ano seguinte, e a comparação correta exige simular os dois cenários: no Simples, a alíquota efetiva do documento único; no regime regular, CBS e IBS com crédito amplo. O simulador desta página trata apenas o regime regular.</p>
+  </details>
+
+  <details><summary>Minha empresa presta serviços e vende produtos. Dá para separar as alíquotas?</summary>
+    <p>Sim, e é obrigatório separar. A redução de 30% ou 60% está vinculada à operação e ao item, não à empresa: uma clínica que vende medicamentos tem redução de 60% tanto no serviço quanto no medicamento, mas um escritório que vende livros próprios tem a receita de serviço com redução de 30% e a de venda de mercadoria no regime padrão. A segregação precisa existir na emissão do documento fiscal; recompor depois, na apuração, é o caminho mais curto para uma autuação.</p>
+  </details>
+</section>
+<section class="g-sec g-prose">
+  <h2>Falta uma pergunta sua?</h2>
+  <p>O <a href="./">simulador</a> responde às perguntas de número; o <a href="./cbs-2027-guia.html">guia</a> explica as regras e as fontes oficiais; e os <a href="#examples">exemplos</a> mostram a conta completa de três perfis diferentes.</p>
 </section>
 
 <section class="g-sec g-prose" id="fontes">

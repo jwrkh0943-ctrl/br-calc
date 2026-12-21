@@ -7,18 +7,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://rulecalc.io/br-calc/cbs-2027-duvidas.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://rulecalc.io/br-calc/cbs-2027-exemplos.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://rulecalc.io/br-calc/cbs-2027-guia.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
